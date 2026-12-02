@@ -28,8 +28,9 @@ Learn how easy it is to add support for NFC in your app and take advantage of th
 - [Creating NFC Tags from Your iPhone](https://developer.apple.com/documentation/CoreNFC/creating-nfc-tags-from-your-iphone) _samplecode_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/CoreNFC/creating-nfc-tags-from-your-iphone
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/CoreNFC/creating-nfc-tags-from-your-iphone.json
-- [CoreNFC Tag Reading](https://developer.apple.com/sample-code/wwdc/2017/CoreNFC-Tag-Reading.zip) _samplecode_
-  - Markdown (sosumi.ai): https://sosumi.ai/sample-code/wwdc/2017/CoreNFC-Tag-Reading.zip
+- [Core NFC Tag Reading](https://developer.apple.com/documentation/corenfc/building_an_nfc_tag_reader_app) _samplecode_
+  - Markdown (sosumi.ai): https://sosumi.ai/documentation/corenfc/building_an_nfc_tag_reader_app
+  - DocC JSON: https://developer.apple.com/tutorials/data/documentation/corenfc/building_an_nfc_tag_reader_app.json
 - [Core NFC](https://developer.apple.com/documentation/CoreNFC) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/CoreNFC
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/CoreNFC.json

@@ -28,10 +28,11 @@ Background reading of NFC tags is a new feature for iPhone XS, iPhone XS Max, an
 - [Universal Links for Developers](https://developer.apple.com/ios/universal-links/) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/ios/universal-links/
 - [NFC Forum](https://nfc-forum.org/) _documentation_
-- [2017 Introducing CoreNFC](https://developer.apple.com/videos/play/wwdc2017/718/) _documentation_
+- [2017 Introducing Core NFC](https://developer.apple.com/videos/play/wwdc2017/718/) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/videos/play/wwdc2017/718/
-- [CoreNFC Tag Reading](https://developer.apple.com/sample-code/wwdc/2017/CoreNFC-Tag-Reading.zip) _samplecode_
-  - Markdown (sosumi.ai): https://sosumi.ai/sample-code/wwdc/2017/CoreNFC-Tag-Reading.zip
+- [Core NFC Tag Reading](https://developer.apple.com/documentation/corenfc/building_an_nfc_tag_reader_app) _samplecode_
+  - Markdown (sosumi.ai): https://sosumi.ai/documentation/corenfc/building_an_nfc_tag_reader_app
+  - DocC JSON: https://developer.apple.com/tutorials/data/documentation/corenfc/building_an_nfc_tag_reader_app.json
 - [Core NFC](https://developer.apple.com/documentation/CoreNFC) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/CoreNFC
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/CoreNFC.json

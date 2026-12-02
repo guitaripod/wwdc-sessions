@@ -57,18 +57,19 @@
       "description": "NFC Standards"
     },
     {
-      "title": "2017 Introducing CoreNFC",
+      "title": "2017 Introducing Core NFC",
       "url": "https://developer.apple.com/videos/play/wwdc2017/718/",
       "type": "documentation",
-      "description": "Intro to CoreNFC video",
+      "description": "Intro to Core NFC video",
       "sosumiURL": "https://sosumi.ai/videos/play/wwdc2017/718/"
     },
     {
-      "title": "CoreNFC Tag Reading",
-      "url": "https://developer.apple.com/sample-code/wwdc/2017/CoreNFC-Tag-Reading.zip",
+      "title": "Core NFC Tag Reading",
+      "url": "https://developer.apple.com/documentation/corenfc/building_an_nfc_tag_reader_app",
       "type": "samplecode",
       "description": "Shows how to integrate Core NFC Framework into your application to enable NFC tag reading.",
-      "sosumiURL": "https://sosumi.ai/sample-code/wwdc/2017/CoreNFC-Tag-Reading.zip"
+      "sosumiURL": "https://sosumi.ai/documentation/corenfc/building_an_nfc_tag_reader_app",
+      "doccJSON": "https://developer.apple.com/tutorials/data/documentation/corenfc/building_an_nfc_tag_reader_app.json"
     },
     {
       "title": "Core NFC",
