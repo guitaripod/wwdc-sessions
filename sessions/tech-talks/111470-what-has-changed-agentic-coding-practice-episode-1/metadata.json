@@ -1,0 +1,56 @@
+{
+  "$schema": "https://raw.githubusercontent.com/guitaripod/wwdc-sessions/master/schema/session.schema.json",
+  "schemaVersion": 1,
+  "id": "tech-talks-111470",
+  "event": "tech-talks",
+  "eventName": "Tech Talks",
+  "year": 2026,
+  "eventContentId": 111470,
+  "title": "What has changed? | Agentic coding practice (Episode 1)",
+  "description": "In the first video of our agentic coding series, you’ll discover how coding agents are changing the app development process. Learn how to express your intent clearly (while still leaving room for an agent to surprise you), and explore how to stay connected to your code.",
+  "url": "https://developer.apple.com/videos/play/tech-talks/111470",
+  "sosumiURL": "https://sosumi.ai/videos/play/tech-talks/111470",
+  "type": "Video",
+  "publishedAt": "2026-12-07T10:00:00-08:00",
+  "platforms": [
+    "iOS",
+    "iPadOS",
+    "macOS",
+    "tvOS",
+    "visionOS",
+    "watchOS"
+  ],
+  "keywords": [],
+  "topics": [
+    "Developer Tools"
+  ],
+  "primaryTopic": "Developer Tools",
+  "duration": 1347,
+  "hasTranscript": true,
+  "transcriptWordCount": 4406,
+  "availableLanguages": [
+    "eng",
+    "fra",
+    "jpn",
+    "kor",
+    "por",
+    "spa",
+    "zho"
+  ],
+  "media": {
+    "hls": "https://devstreaming-cdn.apple.com/videos/tech-talks/111470/1/bb9a529a-c7bf-4cd3-8752-2c18001bb315/cmaf.m3u8",
+    "downloadHLS": "https://devstreaming-cdn.apple.com/videos/tech-talks/111470/1/bb9a529a-c7bf-4cd3-8752-2c18001bb315/cmaf-download.m3u8",
+    "downloadSD": "https://devstreaming-cdn.apple.com/videos/tech-talks/111470/1/bb9a529a-c7bf-4cd3-8752-2c18001bb315/downloads/tech-talks-111470_sd.mp4",
+    "downloadHD": "https://devstreaming-cdn.apple.com/videos/tech-talks/111470/1/bb9a529a-c7bf-4cd3-8752-2c18001bb315/downloads/tech-talks-111470_hd.mp4",
+    "duration": 1347
+  },
+  "codeSnippets": [],
+  "resources": [],
+  "path": "sessions/tech-talks/111470-what-has-changed-agentic-coding-practice-episode-1/",
+  "files": {
+    "metadata": "sessions/tech-talks/111470-what-has-changed-agentic-coding-practice-episode-1/metadata.json",
+    "readme": "sessions/tech-talks/111470-what-has-changed-agentic-coding-practice-episode-1/README.md",
+    "transcript": "sessions/tech-talks/111470-what-has-changed-agentic-coding-practice-episode-1/transcript.md",
+    "transcriptJSON": "sessions/tech-talks/111470-what-has-changed-agentic-coding-practice-episode-1/transcript.json"
+  }
+}

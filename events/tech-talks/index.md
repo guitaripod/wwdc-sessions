@@ -1,6 +1,6 @@
 # Tech Talks Sessions
 
-106 sessions · 105 with transcripts.
+107 sessions · 106 with transcripts.
 
 ## AI & Machine Learning
 
@@ -109,6 +109,7 @@
 - [Using Web Inspector with tvOS Apps](../../sessions/tech-talks/402-using-web-inspector-with-tvos-apps/README.md) · 📝
 - [Web Inspector Walkthrough](../../sessions/tech-talks/401-web-inspector-walkthrough/README.md) · 📝
 - [What can you do on an Apple silicon Mac?](../../sessions/tech-talks/10865-what-can-you-do-on-an-apple-silicon-mac/README.md) · 📝
+- [What has changed? | Agentic coding practice (Episode 1)](../../sessions/tech-talks/111470-what-has-changed-agentic-coding-practice-episode-1/README.md) · 📝
 
 ## Essentials
 

@@ -2,15 +2,15 @@
   "$schema": "https://raw.githubusercontent.com/guitaripod/wwdc-sessions/master/schema/catalog.schema.json",
   "schemaVersion": 1,
   "builderVersion": 2,
-  "generatedAt": "2026-12-02T04:09:03+00:00",
-  "sourceUpdated": "2026-12-01T09:32:44-08:00",
+  "generatedAt": "2026-12-08T19:24:10+00:00",
+  "sourceUpdated": "2026-12-08T10:04:04-08:00",
   "source": "Apple WWDC developer-video feeds (resolved via api2024.wwdc.io)",
   "rawBase": "https://raw.githubusercontent.com/guitaripod/wwdc-sessions/master",
   "license": "Content © Apple Inc. Tooling under MIT (see LICENSE/NOTICE).",
   "counts": {
     "events": 15,
-    "sessions": 1681,
-    "transcripts": 1596
+    "sessions": 1682,
+    "transcripts": 1597
   },
   "links": {
     "events": "events.json",
@@ -138,8 +138,8 @@
       "name": "Tech Talks",
       "year": 2017,
       "startTime": "2017-07-01T00:00:00-07:00",
-      "sessionCount": 106,
-      "transcriptCount": 105,
+      "sessionCount": 107,
+      "transcriptCount": 106,
       "index": "events/tech-talks/index.md",
       "indexJSON": "events/tech-talks/index.json"
     },
@@ -1784,6 +1784,46 @@
       "codeSnippetCount": 11,
       "path": "sessions/tech-talks/111468-bring-touch-to-your-mac-app/",
       "description": "Discover how to add touch capabilities to your Mac app. Explore how to transition from classic mouse tracking APIs to modern gesture recognizers and touch-native controls. Find out how to optimize hit targets, implement multi-touch interactions, and manage system gestures to deliver an incredible touch experience. To get the most out of this session, watch Design for Touch on Mac."
+    },
+    {
+      "id": "tech-talks-111470",
+      "event": "tech-talks",
+      "year": 2026,
+      "eventContentId": 111470,
+      "title": "What has changed? | Agentic coding practice (Episode 1)",
+      "type": "Video",
+      "url": "https://developer.apple.com/videos/play/tech-talks/111470",
+      "sosumiURL": "https://sosumi.ai/videos/play/tech-talks/111470",
+      "duration": 1347,
+      "publishedAt": "2026-12-07T10:00:00-08:00",
+      "platforms": [
+        "iOS",
+        "iPadOS",
+        "macOS",
+        "tvOS",
+        "visionOS",
+        "watchOS"
+      ],
+      "primaryTopic": "Developer Tools",
+      "topics": [
+        "Developer Tools"
+      ],
+      "keywords": [],
+      "hasTranscript": true,
+      "transcriptWordCount": 4406,
+      "availableLanguages": [
+        "eng",
+        "fra",
+        "jpn",
+        "kor",
+        "por",
+        "spa",
+        "zho"
+      ],
+      "resourceCount": 0,
+      "codeSnippetCount": 0,
+      "path": "sessions/tech-talks/111470-what-has-changed-agentic-coding-practice-episode-1/",
+      "description": "In the first video of our agentic coding series, you’ll discover how coding agents are changing the app development process. Learn how to express your intent clearly (while still leaving room for an agent to surprise you), and explore how to stay connected to your code."
     },
     {
       "id": "wwdc2026-101",

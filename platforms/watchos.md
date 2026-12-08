@@ -1,6 +1,6 @@
 # watchOS Sessions
 
-681 sessions.
+682 sessions.
 
 - [AllTrails: Momentum without a rewrite](../sessions/meet-with-apple/274-alltrails-momentum-without-a-rewrite/README.md) — Meet with Apple
 - [Apple Intelligence Group Lab](../sessions/meet-with-apple/290-apple-intelligence-group-lab/README.md) — Meet with Apple
@@ -13,6 +13,7 @@
 - [Discover the Apple Design Resources](../sessions/tech-talks/111427-discover-the-apple-design-resources/README.md) — Tech Talks
 - [Meet agentic coding in Xcode](../sessions/tech-talks/111428-meet-agentic-coding-in-xcode/README.md) — Tech Talks
 - [Prepare your app for Accessibility Nutrition Labels](../sessions/tech-talks/111433-prepare-your-app-for-accessibility-nutrition-labels/README.md) — Tech Talks
+- [What has changed? | Agentic coding practice (Episode 1)](../sessions/tech-talks/111470-what-has-changed-agentic-coding-practice-episode-1/README.md) — Tech Talks
 - [Accessibility Technologies Group Lab](../sessions/wwdc2026/8005-accessibility-technologies-group-lab/README.md) — WWDC26
 - [Announcing Apple’s next big step for Siri and iPhone](../sessions/wwdc2026/121-announcing-apple-s-next-big-step-for-siri-and-iphone/README.md) — WWDC26
 - [Build real-time apps and services with gRPC and Swift](../sessions/wwdc2026/265-build-real-time-apps-and-services-with-grpc-and-swift/README.md) — WWDC26

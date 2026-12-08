@@ -1,6 +1,6 @@
 # iOS Sessions
 
-1383 sessions.
+1384 sessions.
 
 - [AllTrails: Momentum without a rewrite](../sessions/meet-with-apple/274-alltrails-momentum-without-a-rewrite/README.md) — Meet with Apple
 - [Apple Intelligence Group Lab](../sessions/meet-with-apple/290-apple-intelligence-group-lab/README.md) — Meet with Apple
@@ -28,6 +28,7 @@
 - [Prepare your app for iPhone Duo](../sessions/tech-talks/111461-prepare-your-app-for-iphone-duo/README.md) — Tech Talks
 - [Raise the bar with iPhone Duo](../sessions/tech-talks/111462-raise-the-bar-with-iphone-duo/README.md) — Tech Talks
 - [Strike a pose with adaptive layouts on iPhone Duo](../sessions/tech-talks/111463-strike-a-pose-with-adaptive-layouts-on-iphone-duo/README.md) — Tech Talks
+- [What has changed? | Agentic coding practice (Episode 1)](../sessions/tech-talks/111470-what-has-changed-agentic-coding-practice-episode-1/README.md) — Tech Talks
 - [Accessibility Technologies Group Lab](../sessions/wwdc2026/8005-accessibility-technologies-group-lab/README.md) — WWDC26
 - [Announcing Apple’s next big step for Siri and iPhone](../sessions/wwdc2026/121-announcing-apple-s-next-big-step-for-siri-and-iphone/README.md) — WWDC26
 - [Best practices for integrating visual intelligence in your app](../sessions/wwdc2026/297-best-practices-for-integrating-visual-intelligence-in-your-a/README.md) — WWDC26
