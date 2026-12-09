@@ -1,6 +1,6 @@
 # AI & Machine Learning
 
-139 sessions across all events.
+140 sessions across all events.
 
 
 ### Meet with Apple
@@ -8,6 +8,7 @@
 - [Apple Intelligence Group Lab](../sessions/meet-with-apple/290-apple-intelligence-group-lab/README.md)
 - [Apple Intelligence Group Lab](../sessions/meet-with-apple/291-apple-intelligence-group-lab/README.md)
 - [Code-along: Experiment with coding intelligence in Xcode 26](../sessions/meet-with-apple/268-code-along-experiment-with-coding-intelligence-in-xcode-26/README.md)
+- [Get started with agentic coding in Xcode](../sessions/meet-with-apple/295-get-started-with-agentic-coding-in-xcode/README.md)
 
 ### Tech Talks
 

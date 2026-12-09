@@ -1,6 +1,6 @@
 # Meet with Apple Sessions
 
-75 sessions · 71 with transcripts.
+76 sessions · 71 with transcripts.
 
 ## AI & Machine Learning
 
@@ -8,6 +8,7 @@
 - [Apple Intelligence Group Lab](../../sessions/meet-with-apple/291-apple-intelligence-group-lab/README.md) · 📝
 - [Code along with the Foundation Models framework](../../sessions/meet-with-apple/205-code-along-with-the-foundation-models-framework/README.md) · 📝
 - [Code-along: Experiment with coding intelligence in Xcode 26](../../sessions/meet-with-apple/268-code-along-experiment-with-coding-intelligence-in-xcode-26/README.md) · 📝
+- [Get started with agentic coding in Xcode](../../sessions/meet-with-apple/295-get-started-with-agentic-coding-in-xcode/README.md)
 
 ## Audio & Video
 

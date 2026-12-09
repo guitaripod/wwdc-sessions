@@ -1,6 +1,6 @@
 # macOS Sessions
 
-1178 sessions.
+1179 sessions.
 
 - [Apple Intelligence Group Lab](../sessions/meet-with-apple/290-apple-intelligence-group-lab/README.md) — Meet with Apple
 - [Apple Intelligence Group Lab](../sessions/meet-with-apple/291-apple-intelligence-group-lab/README.md) — Meet with Apple
@@ -22,6 +22,7 @@
 - [Discover the Apple Design Resources](../sessions/tech-talks/111427-discover-the-apple-design-resources/README.md) — Tech Talks
 - [Meet agentic coding in Xcode](../sessions/tech-talks/111428-meet-agentic-coding-in-xcode/README.md) — Tech Talks
 - [Prepare your app for Accessibility Nutrition Labels](../sessions/tech-talks/111433-prepare-your-app-for-accessibility-nutrition-labels/README.md) — Tech Talks
+- [Prototype with intention | Agentic coding practice (Episode 2)](../sessions/tech-talks/111471-prototype-with-intention-agentic-coding-practice-episode-2/README.md) — Tech Talks
 - [What has changed? | Agentic coding practice (Episode 1)](../sessions/tech-talks/111470-what-has-changed-agentic-coding-practice-episode-1/README.md) — Tech Talks
 - [Accessibility Technologies Group Lab](../sessions/wwdc2026/8005-accessibility-technologies-group-lab/README.md) — WWDC26
 - [Announcing Apple’s next big step for Siri and iPhone](../sessions/wwdc2026/121-announcing-apple-s-next-big-step-for-siri-and-iphone/README.md) — WWDC26

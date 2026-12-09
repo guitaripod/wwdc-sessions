@@ -1,6 +1,6 @@
 # iOS Sessions
 
-1384 sessions.
+1385 sessions.
 
 - [AllTrails: Momentum without a rewrite](../sessions/meet-with-apple/274-alltrails-momentum-without-a-rewrite/README.md) — Meet with Apple
 - [Apple Intelligence Group Lab](../sessions/meet-with-apple/290-apple-intelligence-group-lab/README.md) — Meet with Apple
@@ -26,6 +26,7 @@
 - [Meet agentic coding in Xcode](../sessions/tech-talks/111428-meet-agentic-coding-in-xcode/README.md) — Tech Talks
 - [Prepare your app for Accessibility Nutrition Labels](../sessions/tech-talks/111433-prepare-your-app-for-accessibility-nutrition-labels/README.md) — Tech Talks
 - [Prepare your app for iPhone Duo](../sessions/tech-talks/111461-prepare-your-app-for-iphone-duo/README.md) — Tech Talks
+- [Prototype with intention | Agentic coding practice (Episode 2)](../sessions/tech-talks/111471-prototype-with-intention-agentic-coding-practice-episode-2/README.md) — Tech Talks
 - [Raise the bar with iPhone Duo](../sessions/tech-talks/111462-raise-the-bar-with-iphone-duo/README.md) — Tech Talks
 - [Strike a pose with adaptive layouts on iPhone Duo](../sessions/tech-talks/111463-strike-a-pose-with-adaptive-layouts-on-iphone-duo/README.md) — Tech Talks
 - [What has changed? | Agentic coding practice (Episode 1)](../sessions/tech-talks/111470-what-has-changed-agentic-coding-practice-episode-1/README.md) — Tech Talks

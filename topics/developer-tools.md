@@ -1,6 +1,6 @@
 # Developer Tools
 
-255 sessions across all events.
+256 sessions across all events.
 
 
 ### Meet with Apple
@@ -13,6 +13,7 @@
 ### Tech Talks
 
 - [Meet agentic coding in Xcode](../sessions/tech-talks/111428-meet-agentic-coding-in-xcode/README.md)
+- [Prototype with intention | Agentic coding practice (Episode 2)](../sessions/tech-talks/111471-prototype-with-intention-agentic-coding-practice-episode-2/README.md)
 - [What has changed? | Agentic coding practice (Episode 1)](../sessions/tech-talks/111470-what-has-changed-agentic-coding-practice-episode-1/README.md)
 
 ### WWDC26

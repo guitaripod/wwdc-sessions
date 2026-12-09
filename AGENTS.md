@@ -4,7 +4,7 @@ A knowledge base of **Apple WWDC developer sessions** (WWDC 2014-2026, plus Tech
 with Apple), structured for direct consumption by AI agents. Free, non-commercial, and
 complementary to Apple's official material — every session links back to developer.apple.com.
 
-**1682 sessions · 1597 transcripts · 15 events ·
+**1684 sessions · 1598 transcripts · 15 events ·
 19 topics.**
 
 ## Layout
@@ -76,7 +76,7 @@ the session's `sosumiURL` or Apple's feed.
 |---|---|---|---|
 | WWDC26 | wwdc2026 | 140 | 137 |
 | WWDC25 | wwdc2025 | 122 | 120 |
-| Meet with Apple | meet-with-apple | 75 | 71 |
+| Meet with Apple | meet-with-apple | 76 | 71 |
 | WWDC24 | wwdc2024 | 123 | 123 |
 | WWDC23 | wwdc2023 | 181 | 181 |
 | WWDC22 | wwdc2022 | 205 | 184 |
@@ -85,7 +85,7 @@ the session's `sosumiURL` or Apple's feed.
 | WWDC19 | wwdc2019 | 159 | 152 |
 | WWDC18 | wwdc2018 | 40 | 40 |
 | WWDC17 | wwdc2017 | 41 | 41 |
-| Tech Talks | tech-talks | 107 | 106 |
+| Tech Talks | tech-talks | 108 | 107 |
 | WWDC16 | wwdc2016 | 19 | 18 |
 | WWDC15 | wwdc2015 | 13 | 13 |
 | WWDC14 | wwdc2014 | 6 | 6 |
