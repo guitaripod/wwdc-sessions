@@ -1,0 +1,56 @@
+{
+  "$schema": "https://raw.githubusercontent.com/guitaripod/wwdc-sessions/master/schema/session.schema.json",
+  "schemaVersion": 1,
+  "id": "tech-talks-111472",
+  "event": "tech-talks",
+  "eventName": "Tech Talks",
+  "year": 2026,
+  "eventContentId": 111472,
+  "title": "Plans and Validations | Agentic coding practice (Episode 3)",
+  "description": "Discover why great planning and great validation go hand in hand when you work with coding agents. Learn how agents complete tasks and Xcode speeds up that process with live diagnostics and preview rendering. Find out how to frame a task to work effectively with agents.",
+  "url": "https://developer.apple.com/videos/play/tech-talks/111472",
+  "sosumiURL": "https://sosumi.ai/videos/play/tech-talks/111472",
+  "type": "Video",
+  "publishedAt": "2026-12-11T10:00:00-08:00",
+  "platforms": [
+    "iOS",
+    "iPadOS",
+    "macOS",
+    "tvOS",
+    "visionOS",
+    "watchOS"
+  ],
+  "keywords": [],
+  "topics": [
+    "Developer Tools"
+  ],
+  "primaryTopic": "Developer Tools",
+  "duration": 2259,
+  "hasTranscript": true,
+  "transcriptWordCount": 7497,
+  "availableLanguages": [
+    "eng",
+    "fra",
+    "jpn",
+    "kor",
+    "por",
+    "spa",
+    "zho"
+  ],
+  "media": {
+    "hls": "https://devstreaming-cdn.apple.com/videos/tech-talks/111472/1/74608bc8-9eae-40a1-922b-08a9ba6dc724/cmaf.m3u8",
+    "downloadHLS": "https://devstreaming-cdn.apple.com/videos/tech-talks/111472/1/74608bc8-9eae-40a1-922b-08a9ba6dc724/cmaf-download.m3u8",
+    "downloadSD": "https://devstreaming-cdn.apple.com/videos/tech-talks/111472/1/74608bc8-9eae-40a1-922b-08a9ba6dc724/downloads/tech-talks-111472_sd.mp4",
+    "downloadHD": "https://devstreaming-cdn.apple.com/videos/tech-talks/111472/1/74608bc8-9eae-40a1-922b-08a9ba6dc724/downloads/tech-talks-111472_hd.mp4",
+    "duration": 2259
+  },
+  "codeSnippets": [],
+  "resources": [],
+  "path": "sessions/tech-talks/111472-plans-and-validations-agentic-coding-practice-episode-3/",
+  "files": {
+    "metadata": "sessions/tech-talks/111472-plans-and-validations-agentic-coding-practice-episode-3/metadata.json",
+    "readme": "sessions/tech-talks/111472-plans-and-validations-agentic-coding-practice-episode-3/README.md",
+    "transcript": "sessions/tech-talks/111472-plans-and-validations-agentic-coding-practice-episode-3/transcript.md",
+    "transcriptJSON": "sessions/tech-talks/111472-plans-and-validations-agentic-coding-practice-episode-3/transcript.json"
+  }
+}

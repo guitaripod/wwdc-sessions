@@ -2,15 +2,15 @@
   "$schema": "https://raw.githubusercontent.com/guitaripod/wwdc-sessions/master/schema/catalog.schema.json",
   "schemaVersion": 1,
   "builderVersion": 2,
-  "generatedAt": "2026-12-10T23:51:54+00:00",
-  "sourceUpdated": "2026-12-10T13:20:18-08:00",
+  "generatedAt": "2026-12-12T00:17:50+00:00",
+  "sourceUpdated": "2026-12-11T14:54:41-08:00",
   "source": "Apple WWDC developer-video feeds (resolved via api2024.wwdc.io)",
   "rawBase": "https://raw.githubusercontent.com/guitaripod/wwdc-sessions/master",
   "license": "Content © Apple Inc. Tooling under MIT (see LICENSE/NOTICE).",
   "counts": {
     "events": 15,
-    "sessions": 1684,
-    "transcripts": 1598
+    "sessions": 1685,
+    "transcripts": 1600
   },
   "links": {
     "events": "events.json",
@@ -49,7 +49,7 @@
       "year": 2025,
       "startTime": "2025-07-10T10:00:00-07:00",
       "sessionCount": 76,
-      "transcriptCount": 71,
+      "transcriptCount": 72,
       "index": "events/meet-with-apple/index.md",
       "indexJSON": "events/meet-with-apple/index.json"
     },
@@ -138,8 +138,8 @@
       "name": "Tech Talks",
       "year": 2017,
       "startTime": "2017-07-01T00:00:00-07:00",
-      "sessionCount": 108,
-      "transcriptCount": 107,
+      "sessionCount": 109,
+      "transcriptCount": 108,
       "index": "events/tech-talks/index.md",
       "indexJSON": "events/tech-talks/index.json"
     },
@@ -1198,18 +1198,26 @@
       "type": "Video",
       "url": "https://developer.apple.com/videos/play/meet-with-apple/295",
       "sosumiURL": "https://sosumi.ai/videos/play/meet-with-apple/295",
-      "duration": null,
-      "publishedAt": "2026-12-08T00:00:00-08:00",
+      "duration": 3492,
+      "publishedAt": "2026-12-10T00:00:00-08:00",
       "platforms": [],
       "primaryTopic": "AI & Machine Learning",
       "topics": [
         "AI & Machine Learning"
       ],
       "keywords": [],
-      "hasTranscript": false,
-      "transcriptWordCount": 0,
-      "availableLanguages": [],
-      "resourceCount": 0,
+      "hasTranscript": true,
+      "transcriptWordCount": 10075,
+      "availableLanguages": [
+        "eng",
+        "fra",
+        "jpn",
+        "kor",
+        "por",
+        "spa",
+        "zho"
+      ],
+      "resourceCount": 1,
       "codeSnippetCount": 0,
       "path": "sessions/meet-with-apple/295-get-started-with-agentic-coding-in-xcode/",
       "description": "Take the first steps toward building your app with agentic coding tools in Xcode. In this online event, you can ask questions and learn from Apple engineers and designers how to plan, build, and test your app with coding agents."
@@ -1889,6 +1897,46 @@
       "codeSnippetCount": 0,
       "path": "sessions/tech-talks/111471-prototype-with-intention-agentic-coding-practice-episode-2/",
       "description": "Learn how to push coding agents past familiar conventions toward designs that feel unique to your app. Discover how to explore a wide range of concepts quickly and test them with real-world content like long text and real images. Explore how custom tuning panels help you refine the animations and transitions that bring delight to your app."
+    },
+    {
+      "id": "tech-talks-111472",
+      "event": "tech-talks",
+      "year": 2026,
+      "eventContentId": 111472,
+      "title": "Plans and Validations | Agentic coding practice (Episode 3)",
+      "type": "Video",
+      "url": "https://developer.apple.com/videos/play/tech-talks/111472",
+      "sosumiURL": "https://sosumi.ai/videos/play/tech-talks/111472",
+      "duration": 2259,
+      "publishedAt": "2026-12-11T10:00:00-08:00",
+      "platforms": [
+        "iOS",
+        "iPadOS",
+        "macOS",
+        "tvOS",
+        "visionOS",
+        "watchOS"
+      ],
+      "primaryTopic": "Developer Tools",
+      "topics": [
+        "Developer Tools"
+      ],
+      "keywords": [],
+      "hasTranscript": true,
+      "transcriptWordCount": 7497,
+      "availableLanguages": [
+        "eng",
+        "fra",
+        "jpn",
+        "kor",
+        "por",
+        "spa",
+        "zho"
+      ],
+      "resourceCount": 0,
+      "codeSnippetCount": 0,
+      "path": "sessions/tech-talks/111472-plans-and-validations-agentic-coding-practice-episode-3/",
+      "description": "Discover why great planning and great validation go hand in hand when you work with coding agents. Learn how agents complete tasks and Xcode speeds up that process with live diagnostics and preview rendering. Find out how to frame a task to work effectively with agents."
     },
     {
       "id": "wwdc2026-101",

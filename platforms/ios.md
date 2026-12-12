@@ -1,10 +1,10 @@
 # iOS Sessions
 
-1385 sessions.
+1386 sessions.
 
 - [AllTrails: Momentum without a rewrite](../sessions/meet-with-apple/274-alltrails-momentum-without-a-rewrite/README.md) — Meet with Apple
-- [Apple Intelligence Group Lab](../sessions/meet-with-apple/290-apple-intelligence-group-lab/README.md) — Meet with Apple
 - [Apple Intelligence Group Lab](../sessions/meet-with-apple/291-apple-intelligence-group-lab/README.md) — Meet with Apple
+- [Apple Intelligence Group Lab](../sessions/meet-with-apple/290-apple-intelligence-group-lab/README.md) — Meet with Apple
 - [Boost your app’s speed and efficiency](../sessions/meet-with-apple/284-boost-your-app-s-speed-and-efficiency/README.md) — Meet with Apple
 - [Code-along: Experiment with coding intelligence in Xcode 26](../sessions/meet-with-apple/268-code-along-experiment-with-coding-intelligence-in-xcode-26/README.md) — Meet with Apple
 - [Discover what’s next: The biggest updates from WWDC26](../sessions/meet-with-apple/277-discover-what-s-next-the-biggest-updates-from-wwdc26/README.md) — Meet with Apple
@@ -13,10 +13,10 @@
 - [IETF HLS Interest Day](../sessions/meet-with-apple/283-ietf-hls-interest-day/README.md) — Meet with Apple
 - [Q&A: Swift concurrency](../sessions/meet-with-apple/276-q-a-swift-concurrency/README.md) — Meet with Apple
 - [SwiftUI foundations: Build great apps with SwiftUI](../sessions/meet-with-apple/267-swiftui-foundations-build-great-apps-with-swiftui/README.md) — Meet with Apple
-- [iPhone Duo Group Lab](../sessions/meet-with-apple/287-iphone-duo-group-lab/README.md) — Meet with Apple
-- [iPhone Duo Group Lab](../sessions/meet-with-apple/286-iphone-duo-group-lab/README.md) — Meet with Apple
 - [iPhone Duo Group Lab](../sessions/meet-with-apple/285-iphone-duo-group-lab/README.md) — Meet with Apple
 - [iPhone Duo Group Lab](../sessions/meet-with-apple/288-iphone-duo-group-lab/README.md) — Meet with Apple
+- [iPhone Duo Group Lab](../sessions/meet-with-apple/287-iphone-duo-group-lab/README.md) — Meet with Apple
+- [iPhone Duo Group Lab](../sessions/meet-with-apple/286-iphone-duo-group-lab/README.md) — Meet with Apple
 - [Accelerate your machine learning workloads with the M5 and A19 GPUs](../sessions/tech-talks/111432-accelerate-your-machine-learning-workloads-with-the-m5-and-a/README.md) — Tech Talks
 - [Boost your graphics performance with the M5 and A19 GPUs](../sessions/tech-talks/111431-boost-your-graphics-performance-with-the-m5-and-a19-gpus/README.md) — Tech Talks
 - [Build a great camera experience for iPhone Duo](../sessions/tech-talks/111465-build-a-great-camera-experience-for-iphone-duo/README.md) — Tech Talks
@@ -24,6 +24,7 @@
 - [Discover the Apple Design Resources](../sessions/tech-talks/111427-discover-the-apple-design-resources/README.md) — Tech Talks
 - [Leverage multiple displays and scenes on iPhone Duo](../sessions/tech-talks/111464-leverage-multiple-displays-and-scenes-on-iphone-duo/README.md) — Tech Talks
 - [Meet agentic coding in Xcode](../sessions/tech-talks/111428-meet-agentic-coding-in-xcode/README.md) — Tech Talks
+- [Plans and Validations | Agentic coding practice (Episode 3)](../sessions/tech-talks/111472-plans-and-validations-agentic-coding-practice-episode-3/README.md) — Tech Talks
 - [Prepare your app for Accessibility Nutrition Labels](../sessions/tech-talks/111433-prepare-your-app-for-accessibility-nutrition-labels/README.md) — Tech Talks
 - [Prepare your app for iPhone Duo](../sessions/tech-talks/111461-prepare-your-app-for-iphone-duo/README.md) — Tech Talks
 - [Prototype with intention | Agentic coding practice (Episode 2)](../sessions/tech-talks/111471-prototype-with-intention-agentic-coding-practice-episode-2/README.md) — Tech Talks

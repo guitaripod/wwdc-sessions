@@ -1,14 +1,14 @@
 # Meet with Apple Sessions
 
-76 sessions · 71 with transcripts.
+76 sessions · 72 with transcripts.
 
 ## AI & Machine Learning
 
-- [Apple Intelligence Group Lab](../../sessions/meet-with-apple/290-apple-intelligence-group-lab/README.md) · 📝
 - [Apple Intelligence Group Lab](../../sessions/meet-with-apple/291-apple-intelligence-group-lab/README.md) · 📝
+- [Apple Intelligence Group Lab](../../sessions/meet-with-apple/290-apple-intelligence-group-lab/README.md) · 📝
 - [Code along with the Foundation Models framework](../../sessions/meet-with-apple/205-code-along-with-the-foundation-models-framework/README.md) · 📝
 - [Code-along: Experiment with coding intelligence in Xcode 26](../../sessions/meet-with-apple/268-code-along-experiment-with-coding-intelligence-in-xcode-26/README.md) · 📝
-- [Get started with agentic coding in Xcode](../../sessions/meet-with-apple/295-get-started-with-agentic-coding-in-xcode/README.md)
+- [Get started with agentic coding in Xcode](../../sessions/meet-with-apple/295-get-started-with-agentic-coding-in-xcode/README.md) · 📝
 
 ## Audio & Video
 
@@ -34,10 +34,10 @@
 - [Showcase: Learn how apps are integrating the new design and Liquid Glass](../../sessions/meet-with-apple/208-showcase-learn-how-apps-are-integrating-the-new-design-and-l/README.md) · 📝
 - [Touch on Mac Group Lab](../../sessions/meet-with-apple/292-touch-on-mac-group-lab/README.md) · 📝
 - [Touch on Mac Group Lab](../../sessions/meet-with-apple/293-touch-on-mac-group-lab/README.md) · 📝
-- [iPhone Duo Group Lab](../../sessions/meet-with-apple/287-iphone-duo-group-lab/README.md) · 📝
-- [iPhone Duo Group Lab](../../sessions/meet-with-apple/286-iphone-duo-group-lab/README.md) · 📝
 - [iPhone Duo Group Lab](../../sessions/meet-with-apple/285-iphone-duo-group-lab/README.md) · 📝
 - [iPhone Duo Group Lab](../../sessions/meet-with-apple/288-iphone-duo-group-lab/README.md) · 📝
+- [iPhone Duo Group Lab](../../sessions/meet-with-apple/287-iphone-duo-group-lab/README.md) · 📝
+- [iPhone Duo Group Lab](../../sessions/meet-with-apple/286-iphone-duo-group-lab/README.md) · 📝
 
 ## Developer Tools
 
@@ -133,10 +133,10 @@
 - [SwiftUI in motion](../../sessions/meet-with-apple/272-swiftui-in-motion/README.md) · 📝
 - [Touch on Mac Group Lab](../../sessions/meet-with-apple/292-touch-on-mac-group-lab/README.md) · 📝
 - [Touch on Mac Group Lab](../../sessions/meet-with-apple/293-touch-on-mac-group-lab/README.md) · 📝
-- [iPhone Duo Group Lab](../../sessions/meet-with-apple/287-iphone-duo-group-lab/README.md) · 📝
-- [iPhone Duo Group Lab](../../sessions/meet-with-apple/286-iphone-duo-group-lab/README.md) · 📝
 - [iPhone Duo Group Lab](../../sessions/meet-with-apple/285-iphone-duo-group-lab/README.md) · 📝
 - [iPhone Duo Group Lab](../../sessions/meet-with-apple/288-iphone-duo-group-lab/README.md) · 📝
+- [iPhone Duo Group Lab](../../sessions/meet-with-apple/287-iphone-duo-group-lab/README.md) · 📝
+- [iPhone Duo Group Lab](../../sessions/meet-with-apple/286-iphone-duo-group-lab/README.md) · 📝
 
 ## System Services
 

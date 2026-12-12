@@ -1,6 +1,6 @@
 # Tech Talks Sessions
 
-108 sessions · 107 with transcripts.
+109 sessions · 108 with transcripts.
 
 ## AI & Machine Learning
 
@@ -105,6 +105,7 @@
 - [Manage Game Center with the App Store Connect API](../../sessions/tech-talks/111377-manage-game-center-with-the-app-store-connect-api/README.md) · 📝
 - [Meet agentic coding in Xcode](../../sessions/tech-talks/111428-meet-agentic-coding-in-xcode/README.md) · 📝
 - [Optimize subscriptions for success: acquisition](../../sessions/tech-talks/110151-optimize-subscriptions-for-success-acquisition/README.md) · 📝
+- [Plans and Validations | Agentic coding practice (Episode 3)](../../sessions/tech-talks/111472-plans-and-validations-agentic-coding-practice-episode-3/README.md) · 📝
 - [Prototype with intention | Agentic coding practice (Episode 2)](../../sessions/tech-talks/111471-prototype-with-intention-agentic-coding-practice-episode-2/README.md) · 📝
 - [Support customers with StoreKit 2 and App Store Server API](../../sessions/tech-talks/10887-support-customers-with-storekit-2-and-app-store-server-api/README.md) · 📝
 - [Using Web Inspector with tvOS Apps](../../sessions/tech-talks/402-using-web-inspector-with-tvos-apps/README.md) · 📝
