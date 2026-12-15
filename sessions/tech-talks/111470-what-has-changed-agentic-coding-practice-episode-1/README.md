@@ -19,7 +19,7 @@ In the first video of our agentic coding series, you’ll discover how coding ag
 ## Transcript
 
 [Read the transcript](transcript.md) · [Structured JSON](transcript.json)
-(4,406 words)
+(4,278 words)
 
 ## Video
 

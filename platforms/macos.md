@@ -1,6 +1,6 @@
 # macOS Sessions
 
-1180 sessions.
+1181 sessions.
 
 - [Apple Intelligence Group Lab](../sessions/meet-with-apple/291-apple-intelligence-group-lab/README.md) — Meet with Apple
 - [Apple Intelligence Group Lab](../sessions/meet-with-apple/290-apple-intelligence-group-lab/README.md) — Meet with Apple
@@ -21,6 +21,7 @@
 - [Design for touch on Mac](../sessions/tech-talks/111456-design-for-touch-on-mac/README.md) — Tech Talks
 - [Discover the Apple Design Resources](../sessions/tech-talks/111427-discover-the-apple-design-resources/README.md) — Tech Talks
 - [Meet agentic coding in Xcode](../sessions/tech-talks/111428-meet-agentic-coding-in-xcode/README.md) — Tech Talks
+- [Performance is the feature | Agentic coding practice (Episode 4)](../sessions/tech-talks/111476-performance-is-the-feature-agentic-coding-practice-episode-4/README.md) — Tech Talks
 - [Plans and Validations | Agentic coding practice (Episode 3)](../sessions/tech-talks/111472-plans-and-validations-agentic-coding-practice-episode-3/README.md) — Tech Talks
 - [Prepare your app for Accessibility Nutrition Labels](../sessions/tech-talks/111433-prepare-your-app-for-accessibility-nutrition-labels/README.md) — Tech Talks
 - [Prototype with intention | Agentic coding practice (Episode 2)](../sessions/tech-talks/111471-prototype-with-intention-agentic-coding-practice-episode-2/README.md) — Tech Talks

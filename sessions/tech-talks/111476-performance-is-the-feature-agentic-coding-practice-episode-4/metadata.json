@@ -1,0 +1,56 @@
+{
+  "$schema": "https://raw.githubusercontent.com/guitaripod/wwdc-sessions/master/schema/session.schema.json",
+  "schemaVersion": 1,
+  "id": "tech-talks-111476",
+  "event": "tech-talks",
+  "eventName": "Tech Talks",
+  "year": 2026,
+  "eventContentId": 111476,
+  "title": "Performance is the feature | Agentic coding practice (Episode 4)",
+  "description": "Bring the depth of Instruments to your agentic workflow. Discover how `xctrace` works and how it supports specialist skills in Xcode that guide agents to analyze hangs.",
+  "url": "https://developer.apple.com/videos/play/tech-talks/111476",
+  "sosumiURL": "https://sosumi.ai/videos/play/tech-talks/111476",
+  "type": "Video",
+  "publishedAt": "2026-12-14T00:00:00-08:00",
+  "platforms": [
+    "iOS",
+    "iPadOS",
+    "macOS",
+    "tvOS",
+    "visionOS",
+    "watchOS"
+  ],
+  "keywords": [],
+  "topics": [
+    "Developer Tools"
+  ],
+  "primaryTopic": "Developer Tools",
+  "duration": 1194,
+  "hasTranscript": true,
+  "transcriptWordCount": 3234,
+  "availableLanguages": [
+    "eng",
+    "fra",
+    "jpn",
+    "kor",
+    "por",
+    "spa",
+    "zho"
+  ],
+  "media": {
+    "hls": "https://devstreaming-cdn.apple.com/videos/tech-talks/111476/1/2a028c01-cb51-4a32-8a1d-534d08ad666c/cmaf.m3u8",
+    "downloadHLS": "https://devstreaming-cdn.apple.com/videos/tech-talks/111476/1/2a028c01-cb51-4a32-8a1d-534d08ad666c/cmaf-download.m3u8",
+    "downloadSD": "https://devstreaming-cdn.apple.com/videos/tech-talks/111476/1/2a028c01-cb51-4a32-8a1d-534d08ad666c/downloads/tech-talks-111476_sd.mp4",
+    "downloadHD": "https://devstreaming-cdn.apple.com/videos/tech-talks/111476/1/2a028c01-cb51-4a32-8a1d-534d08ad666c/downloads/tech-talks-111476_hd.mp4",
+    "duration": 1194
+  },
+  "codeSnippets": [],
+  "resources": [],
+  "path": "sessions/tech-talks/111476-performance-is-the-feature-agentic-coding-practice-episode-4/",
+  "files": {
+    "metadata": "sessions/tech-talks/111476-performance-is-the-feature-agentic-coding-practice-episode-4/metadata.json",
+    "readme": "sessions/tech-talks/111476-performance-is-the-feature-agentic-coding-practice-episode-4/README.md",
+    "transcript": "sessions/tech-talks/111476-performance-is-the-feature-agentic-coding-practice-episode-4/transcript.md",
+    "transcriptJSON": "sessions/tech-talks/111476-performance-is-the-feature-agentic-coding-practice-episode-4/transcript.json"
+  }
+}

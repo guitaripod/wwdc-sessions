@@ -19,7 +19,7 @@ Learn how to push coding agents past familiar conventions toward designs that fe
 ## Transcript
 
 [Read the transcript](transcript.md) · [Structured JSON](transcript.json)
-(3,375 words)
+(3,206 words)
 
 ## Video
 

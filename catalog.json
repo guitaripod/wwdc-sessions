@@ -2,15 +2,15 @@
   "$schema": "https://raw.githubusercontent.com/guitaripod/wwdc-sessions/master/schema/catalog.schema.json",
   "schemaVersion": 1,
   "builderVersion": 2,
-  "generatedAt": "2026-12-12T00:17:50+00:00",
-  "sourceUpdated": "2026-12-11T14:54:41-08:00",
+  "generatedAt": "2026-12-15T03:20:59+00:00",
+  "sourceUpdated": "2026-12-14T14:13:51-08:00",
   "source": "Apple WWDC developer-video feeds (resolved via api2024.wwdc.io)",
   "rawBase": "https://raw.githubusercontent.com/guitaripod/wwdc-sessions/master",
   "license": "Content © Apple Inc. Tooling under MIT (see LICENSE/NOTICE).",
   "counts": {
     "events": 15,
-    "sessions": 1685,
-    "transcripts": 1600
+    "sessions": 1686,
+    "transcripts": 1601
   },
   "links": {
     "events": "events.json",
@@ -138,8 +138,8 @@
       "name": "Tech Talks",
       "year": 2017,
       "startTime": "2017-07-01T00:00:00-07:00",
-      "sessionCount": 109,
-      "transcriptCount": 108,
+      "sessionCount": 110,
+      "transcriptCount": 109,
       "index": "events/tech-talks/index.md",
       "indexJSON": "events/tech-talks/index.json"
     },
@@ -1843,7 +1843,7 @@
       ],
       "keywords": [],
       "hasTranscript": true,
-      "transcriptWordCount": 4406,
+      "transcriptWordCount": 4278,
       "availableLanguages": [
         "eng",
         "fra",
@@ -1883,7 +1883,7 @@
       ],
       "keywords": [],
       "hasTranscript": true,
-      "transcriptWordCount": 3375,
+      "transcriptWordCount": 3206,
       "availableLanguages": [
         "eng",
         "fra",
@@ -1937,6 +1937,46 @@
       "codeSnippetCount": 0,
       "path": "sessions/tech-talks/111472-plans-and-validations-agentic-coding-practice-episode-3/",
       "description": "Discover why great planning and great validation go hand in hand when you work with coding agents. Learn how agents complete tasks and Xcode speeds up that process with live diagnostics and preview rendering. Find out how to frame a task to work effectively with agents."
+    },
+    {
+      "id": "tech-talks-111476",
+      "event": "tech-talks",
+      "year": 2026,
+      "eventContentId": 111476,
+      "title": "Performance is the feature | Agentic coding practice (Episode 4)",
+      "type": "Video",
+      "url": "https://developer.apple.com/videos/play/tech-talks/111476",
+      "sosumiURL": "https://sosumi.ai/videos/play/tech-talks/111476",
+      "duration": 1194,
+      "publishedAt": "2026-12-14T00:00:00-08:00",
+      "platforms": [
+        "iOS",
+        "iPadOS",
+        "macOS",
+        "tvOS",
+        "visionOS",
+        "watchOS"
+      ],
+      "primaryTopic": "Developer Tools",
+      "topics": [
+        "Developer Tools"
+      ],
+      "keywords": [],
+      "hasTranscript": true,
+      "transcriptWordCount": 3234,
+      "availableLanguages": [
+        "eng",
+        "fra",
+        "jpn",
+        "kor",
+        "por",
+        "spa",
+        "zho"
+      ],
+      "resourceCount": 0,
+      "codeSnippetCount": 0,
+      "path": "sessions/tech-talks/111476-performance-is-the-feature-agentic-coding-practice-episode-4/",
+      "description": "Bring the depth of Instruments to your agentic workflow. Discover how `xctrace` works and how it supports specialist skills in Xcode that guide agents to analyze hangs."
     },
     {
       "id": "wwdc2026-101",
