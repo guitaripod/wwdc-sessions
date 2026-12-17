@@ -1,0 +1,56 @@
+{
+  "$schema": "https://raw.githubusercontent.com/guitaripod/wwdc-sessions/master/schema/session.schema.json",
+  "schemaVersion": 1,
+  "id": "tech-talks-111478",
+  "event": "tech-talks",
+  "eventName": "Tech Talks",
+  "year": 2026,
+  "eventContentId": 111478,
+  "title": "Beyond the task | Agentic coding practice (Episode 5)",
+  "description": "Explore how to scale your agentic workflow to long-running and parallel tasks without losing track of the work. Learn when a custom skill is the right tool, and how to evaluate it. We’ll also explore how the Xcode MCP server works, regardless of where you’re running your work.",
+  "url": "https://developer.apple.com/videos/play/tech-talks/111478",
+  "sosumiURL": "https://sosumi.ai/videos/play/tech-talks/111478",
+  "type": "Video",
+  "publishedAt": "2026-12-16T00:00:00-08:00",
+  "platforms": [
+    "iOS",
+    "iPadOS",
+    "macOS",
+    "tvOS",
+    "visionOS",
+    "watchOS"
+  ],
+  "keywords": [],
+  "topics": [
+    "Developer Tools"
+  ],
+  "primaryTopic": "Developer Tools",
+  "duration": 1501,
+  "hasTranscript": true,
+  "transcriptWordCount": 4674,
+  "availableLanguages": [
+    "eng",
+    "fra",
+    "jpn",
+    "kor",
+    "por",
+    "spa",
+    "zho"
+  ],
+  "media": {
+    "hls": "https://devstreaming-cdn.apple.com/videos/tech-talks/111478/1/6a838d72-c8b9-4538-af86-2efc38050052/cmaf.m3u8",
+    "downloadHLS": "https://devstreaming-cdn.apple.com/videos/tech-talks/111478/1/6a838d72-c8b9-4538-af86-2efc38050052/cmaf-download.m3u8",
+    "downloadSD": "https://devstreaming-cdn.apple.com/videos/tech-talks/111478/1/6a838d72-c8b9-4538-af86-2efc38050052/downloads/tech-talks-111478_sd.mp4",
+    "downloadHD": "https://devstreaming-cdn.apple.com/videos/tech-talks/111478/1/6a838d72-c8b9-4538-af86-2efc38050052/downloads/tech-talks-111478_hd.mp4",
+    "duration": 1501
+  },
+  "codeSnippets": [],
+  "resources": [],
+  "path": "sessions/tech-talks/111478-beyond-the-task-agentic-coding-practice-episode-5/",
+  "files": {
+    "metadata": "sessions/tech-talks/111478-beyond-the-task-agentic-coding-practice-episode-5/metadata.json",
+    "readme": "sessions/tech-talks/111478-beyond-the-task-agentic-coding-practice-episode-5/README.md",
+    "transcript": "sessions/tech-talks/111478-beyond-the-task-agentic-coding-practice-episode-5/transcript.md",
+    "transcriptJSON": "sessions/tech-talks/111478-beyond-the-task-agentic-coding-practice-episode-5/transcript.json"
+  }
+}

@@ -1,6 +1,6 @@
 # iOS Sessions
 
-1387 sessions.
+1388 sessions.
 
 - [AllTrails: Momentum without a rewrite](../sessions/meet-with-apple/274-alltrails-momentum-without-a-rewrite/README.md) — Meet with Apple
 - [Apple Intelligence Group Lab](../sessions/meet-with-apple/291-apple-intelligence-group-lab/README.md) — Meet with Apple
@@ -18,6 +18,7 @@
 - [iPhone Duo Group Lab](../sessions/meet-with-apple/287-iphone-duo-group-lab/README.md) — Meet with Apple
 - [iPhone Duo Group Lab](../sessions/meet-with-apple/286-iphone-duo-group-lab/README.md) — Meet with Apple
 - [Accelerate your machine learning workloads with the M5 and A19 GPUs](../sessions/tech-talks/111432-accelerate-your-machine-learning-workloads-with-the-m5-and-a/README.md) — Tech Talks
+- [Beyond the task | Agentic coding practice (Episode 5)](../sessions/tech-talks/111478-beyond-the-task-agentic-coding-practice-episode-5/README.md) — Tech Talks
 - [Boost your graphics performance with the M5 and A19 GPUs](../sessions/tech-talks/111431-boost-your-graphics-performance-with-the-m5-and-a19-gpus/README.md) — Tech Talks
 - [Build a great camera experience for iPhone Duo](../sessions/tech-talks/111465-build-a-great-camera-experience-for-iphone-duo/README.md) — Tech Talks
 - [Design for iPhone Duo](../sessions/tech-talks/111466-design-for-iphone-duo/README.md) — Tech Talks

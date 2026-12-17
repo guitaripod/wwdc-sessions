@@ -1,6 +1,6 @@
 # macOS Sessions
 
-1181 sessions.
+1182 sessions.
 
 - [Apple Intelligence Group Lab](../sessions/meet-with-apple/291-apple-intelligence-group-lab/README.md) — Meet with Apple
 - [Apple Intelligence Group Lab](../sessions/meet-with-apple/290-apple-intelligence-group-lab/README.md) — Meet with Apple
@@ -15,6 +15,7 @@
 - [Touch on Mac Group Lab](../sessions/meet-with-apple/292-touch-on-mac-group-lab/README.md) — Meet with Apple
 - [Touch on Mac Group Lab](../sessions/meet-with-apple/293-touch-on-mac-group-lab/README.md) — Meet with Apple
 - [Accelerate your machine learning workloads with the M5 and A19 GPUs](../sessions/tech-talks/111432-accelerate-your-machine-learning-workloads-with-the-m5-and-a/README.md) — Tech Talks
+- [Beyond the task | Agentic coding practice (Episode 5)](../sessions/tech-talks/111478-beyond-the-task-agentic-coding-practice-episode-5/README.md) — Tech Talks
 - [Boost your graphics performance with the M5 and A19 GPUs](../sessions/tech-talks/111431-boost-your-graphics-performance-with-the-m5-and-a19-gpus/README.md) — Tech Talks
 - [Bring Live Activities to Mac](../sessions/tech-talks/111467-bring-live-activities-to-mac/README.md) — Tech Talks
 - [Bring Touch to your Mac app](../sessions/tech-talks/111468-bring-touch-to-your-mac-app/README.md) — Tech Talks

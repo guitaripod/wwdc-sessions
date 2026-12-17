@@ -2,15 +2,15 @@
   "$schema": "https://raw.githubusercontent.com/guitaripod/wwdc-sessions/master/schema/catalog.schema.json",
   "schemaVersion": 1,
   "builderVersion": 2,
-  "generatedAt": "2026-12-16T02:51:36+00:00",
-  "sourceUpdated": "2026-12-15T10:25:59-08:00",
+  "generatedAt": "2026-12-17T00:47:41+00:00",
+  "sourceUpdated": "2026-12-16T12:13:43-08:00",
   "source": "Apple WWDC developer-video feeds (resolved via api2024.wwdc.io)",
   "rawBase": "https://raw.githubusercontent.com/guitaripod/wwdc-sessions/master",
   "license": "Content © Apple Inc. Tooling under MIT (see LICENSE/NOTICE).",
   "counts": {
     "events": 15,
-    "sessions": 1686,
-    "transcripts": 1601
+    "sessions": 1687,
+    "transcripts": 1602
   },
   "links": {
     "events": "events.json",
@@ -138,8 +138,8 @@
       "name": "Tech Talks",
       "year": 2017,
       "startTime": "2017-07-01T00:00:00-07:00",
-      "sessionCount": 110,
-      "transcriptCount": 109,
+      "sessionCount": 111,
+      "transcriptCount": 110,
       "index": "events/tech-talks/index.md",
       "indexJSON": "events/tech-talks/index.json"
     },
@@ -1977,6 +1977,46 @@
       "codeSnippetCount": 0,
       "path": "sessions/tech-talks/111476-performance-is-the-feature-agentic-coding-practice-episode-4/",
       "description": "Bring the depth of Instruments to your agentic workflow. Discover how `xctrace` works and how it supports specialist skills in Xcode that guide agents to analyze hangs."
+    },
+    {
+      "id": "tech-talks-111478",
+      "event": "tech-talks",
+      "year": 2026,
+      "eventContentId": 111478,
+      "title": "Beyond the task | Agentic coding practice (Episode 5)",
+      "type": "Video",
+      "url": "https://developer.apple.com/videos/play/tech-talks/111478",
+      "sosumiURL": "https://sosumi.ai/videos/play/tech-talks/111478",
+      "duration": 1501,
+      "publishedAt": "2026-12-16T00:00:00-08:00",
+      "platforms": [
+        "iOS",
+        "iPadOS",
+        "macOS",
+        "tvOS",
+        "visionOS",
+        "watchOS"
+      ],
+      "primaryTopic": "Developer Tools",
+      "topics": [
+        "Developer Tools"
+      ],
+      "keywords": [],
+      "hasTranscript": true,
+      "transcriptWordCount": 4674,
+      "availableLanguages": [
+        "eng",
+        "fra",
+        "jpn",
+        "kor",
+        "por",
+        "spa",
+        "zho"
+      ],
+      "resourceCount": 0,
+      "codeSnippetCount": 0,
+      "path": "sessions/tech-talks/111478-beyond-the-task-agentic-coding-practice-episode-5/",
+      "description": "Explore how to scale your agentic workflow to long-running and parallel tasks without losing track of the work. Learn when a custom skill is the right tool, and how to evaluate it. We’ll also explore how the Xcode MCP server works, regardless of where you’re running your work."
     },
     {
       "id": "wwdc2026-101",
@@ -7336,7 +7376,7 @@
       ],
       "keywords": [],
       "hasTranscript": true,
-      "transcriptWordCount": 11485,
+      "transcriptWordCount": 11468,
       "availableLanguages": [
         "eng",
         "fra",

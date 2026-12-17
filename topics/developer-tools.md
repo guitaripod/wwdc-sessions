@@ -1,6 +1,6 @@
 # Developer Tools
 
-258 sessions across all events.
+259 sessions across all events.
 
 
 ### Meet with Apple
@@ -12,6 +12,7 @@
 
 ### Tech Talks
 
+- [Beyond the task | Agentic coding practice (Episode 5)](../sessions/tech-talks/111478-beyond-the-task-agentic-coding-practice-episode-5/README.md)
 - [Meet agentic coding in Xcode](../sessions/tech-talks/111428-meet-agentic-coding-in-xcode/README.md)
 - [Performance is the feature | Agentic coding practice (Episode 4)](../sessions/tech-talks/111476-performance-is-the-feature-agentic-coding-practice-episode-4/README.md)
 - [Plans and Validations | Agentic coding practice (Episode 3)](../sessions/tech-talks/111472-plans-and-validations-agentic-coding-practice-episode-3/README.md)

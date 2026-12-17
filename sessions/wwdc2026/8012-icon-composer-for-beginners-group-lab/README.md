@@ -18,7 +18,7 @@ Join us online to ask questions, get advice, and follow the discussion about get
 ## Transcript
 
 [Read the transcript](transcript.md) · [Structured JSON](transcript.json)
-(11,485 words)
+(11,468 words)
 
 ## Video
 

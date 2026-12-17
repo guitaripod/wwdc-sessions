@@ -1,6 +1,6 @@
 # tvOS Sessions
 
-739 sessions.
+740 sessions.
 
 - [Apple Intelligence Group Lab](../sessions/meet-with-apple/291-apple-intelligence-group-lab/README.md) — Meet with Apple
 - [Apple Intelligence Group Lab](../sessions/meet-with-apple/290-apple-intelligence-group-lab/README.md) — Meet with Apple
@@ -10,6 +10,7 @@
 - [IETF HLS Interest Day](../sessions/meet-with-apple/283-ietf-hls-interest-day/README.md) — Meet with Apple
 - [Q&A: Swift concurrency](../sessions/meet-with-apple/276-q-a-swift-concurrency/README.md) — Meet with Apple
 - [SwiftUI foundations: Build great apps with SwiftUI](../sessions/meet-with-apple/267-swiftui-foundations-build-great-apps-with-swiftui/README.md) — Meet with Apple
+- [Beyond the task | Agentic coding practice (Episode 5)](../sessions/tech-talks/111478-beyond-the-task-agentic-coding-practice-episode-5/README.md) — Tech Talks
 - [Discover the Apple Design Resources](../sessions/tech-talks/111427-discover-the-apple-design-resources/README.md) — Tech Talks
 - [Meet agentic coding in Xcode](../sessions/tech-talks/111428-meet-agentic-coding-in-xcode/README.md) — Tech Talks
 - [Performance is the feature | Agentic coding practice (Episode 4)](../sessions/tech-talks/111476-performance-is-the-feature-agentic-coding-practice-episode-4/README.md) — Tech Talks

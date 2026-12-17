@@ -1,6 +1,6 @@
 # Tech Talks Sessions
 
-110 sessions · 109 with transcripts.
+111 sessions · 110 with transcripts.
 
 ## AI & Machine Learning
 
@@ -92,6 +92,7 @@
 
 ## Developer Tools
 
+- [Beyond the task | Agentic coding practice (Episode 5)](../../sessions/tech-talks/111478-beyond-the-task-agentic-coding-practice-episode-5/README.md) · 📝
 - [Connect your project to Xcode Cloud](../../sessions/tech-talks/111369-connect-your-project-to-xcode-cloud/README.md) · 📝
 - [Demystify and eliminate hitches in the render phase](../../sessions/tech-talks/10857-demystify-and-eliminate-hitches-in-the-render-phase/README.md) · 📝
 - [Discover Metal Performance HUD](../../sessions/tech-talks/110339-discover-metal-performance-hud/README.md) · 📝
