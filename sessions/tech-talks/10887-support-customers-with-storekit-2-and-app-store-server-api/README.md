@@ -35,7 +35,7 @@ Discover how you can use StoreKit 2, App Store Server API, and App Store Server 
 - [Handling refund notifications](https://developer.apple.com/documentation/StoreKit/handling-refund-notifications) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/StoreKit/handling-refund-notifications
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/StoreKit/handling-refund-notifications.json
-- [In-App Purchase](https://developer.apple.com/documentation/StoreKit/in-app-purchase) _documentation_
+- [Apple In-App Purchase](https://developer.apple.com/documentation/StoreKit/in-app-purchase) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/StoreKit/in-app-purchase
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/StoreKit/in-app-purchase.json
 - [Enabling App Store Server Notifications](https://developer.apple.com/documentation/StoreKit/enabling-app-store-server-notifications) _documentation_

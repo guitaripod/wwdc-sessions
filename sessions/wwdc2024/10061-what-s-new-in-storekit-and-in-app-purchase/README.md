@@ -45,10 +45,10 @@ Learn how to build and deliver even better purchase experiences using the App St
 - [Setting up StoreKit Testing in Xcode](https://developer.apple.com/documentation/Xcode/setting-up-storekit-testing-in-xcode) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/Xcode/setting-up-storekit-testing-in-xcode
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/Xcode/setting-up-storekit-testing-in-xcode.json
-- [In-App Purchase](https://developer.apple.com/documentation/StoreKit/in-app-purchase) _documentation_
+- [Apple In-App Purchase](https://developer.apple.com/documentation/StoreKit/in-app-purchase) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/StoreKit/in-app-purchase
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/StoreKit/in-app-purchase.json
-- [Original API for In-App Purchase](https://developer.apple.com/documentation/StoreKit/original-api-for-in-app-purchase) _documentation_
+- [Original API for Apple In-App Purchase](https://developer.apple.com/documentation/StoreKit/original-api-for-in-app-purchase) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/StoreKit/original-api-for-in-app-purchase
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/StoreKit/original-api-for-in-app-purchase.json
 

@@ -25,9 +25,6 @@ Learn how to create captivating immersive experiences with ARKit’s latest feat
 
 ## Documentation & Resources
 
-- [Building local experiences with room tracking](https://developer.apple.com/documentation/arkit/building_local_experiences_with_room_tracking) _samplecode_
-  - Markdown (sosumi.ai): https://sosumi.ai/documentation/arkit/building_local_experiences_with_room_tracking
-  - DocC JSON: https://developer.apple.com/tutorials/data/documentation/arkit/building_local_experiences_with_room_tracking.json
 - [Forum: Spatial Computing](https://developer.apple.com/forums/topics/spatial-computing?cid=vf-a-0010) _developerForum_
   - Markdown (sosumi.ai): https://sosumi.ai/forums/topics/spatial-computing?cid=vf-a-0010
 

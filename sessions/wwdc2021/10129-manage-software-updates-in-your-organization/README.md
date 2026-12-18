@@ -23,6 +23,9 @@ In a managed device environment, you often need to control the pace of software 
 
 ## Documentation & Resources
 
+- [Schedule OS Update](https://developer.apple.com/documentation/DeviceManagement/Schedule-OS-Update-Command) _documentation_
+  - Markdown (sosumi.ai): https://sosumi.ai/documentation/DeviceManagement/Schedule-OS-Update-Command
+  - DocC JSON: https://developer.apple.com/tutorials/data/documentation/DeviceManagement/Schedule-OS-Update-Command.json
 - [AppleSeed](https://appleseed.apple.com/) _documentation_
 - [Apple Platform Deployment](https://support.apple.com/guide/deployment/) _documentation_
 

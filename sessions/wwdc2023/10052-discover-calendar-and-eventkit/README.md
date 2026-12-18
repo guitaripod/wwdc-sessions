@@ -26,6 +26,9 @@ Discover how you can bring Calendar into your app and help people better manage 
 - [Accessing Calendar using EventKit and EventKitUI](https://developer.apple.com/documentation/EventKit/accessing-calendar-using-eventkit-and-eventkitui) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/EventKit/accessing-calendar-using-eventkit-and-eventkitui
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/EventKit/accessing-calendar-using-eventkit-and-eventkitui.json
+- [Siri Event Suggestions Markup](https://developer.apple.com/documentation/sirieventsuggestionsmarkup) _documentation_
+  - Markdown (sosumi.ai): https://sosumi.ai/documentation/sirieventsuggestionsmarkup
+  - DocC JSON: https://developer.apple.com/tutorials/data/documentation/sirieventsuggestionsmarkup.json
 - [Explore the Human Interface Guidelines for privacy](https://developer.apple.com/design/human-interface-guidelines/privacy) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/design/human-interface-guidelines/privacy
 - [EventKit](https://developer.apple.com/documentation/EventKit) _documentation_

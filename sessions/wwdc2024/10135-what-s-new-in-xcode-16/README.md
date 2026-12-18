@@ -23,9 +23,6 @@ Discover the latest productivity and performance improvements in Xcode 16. Learn
 
 ## Documentation & Resources
 
-- [Previewing your app’s interface in Xcode](https://developer.apple.com/documentation/Xcode/previewing-your-apps-interface-in-xcode) _documentation_
-  - Markdown (sosumi.ai): https://sosumi.ai/documentation/Xcode/previewing-your-apps-interface-in-xcode
-  - DocC JSON: https://developer.apple.com/tutorials/data/documentation/Xcode/previewing-your-apps-interface-in-xcode.json
 - [Xcode](https://developer.apple.com/xcode/) _guide_
   - Markdown (sosumi.ai): https://sosumi.ai/xcode/
 - [Forum: Developer Tools & Services](https://developer.apple.com/forums/topics/developer-tools-and-services?cid=vf-a-0010) _developerForum_

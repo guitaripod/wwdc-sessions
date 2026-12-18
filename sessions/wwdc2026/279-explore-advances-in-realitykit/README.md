@@ -23,12 +23,6 @@ Discover the latest advancements in RealityKit designed to make your apps and ga
 [Read the transcript](transcript.md) · [Structured JSON](transcript.json)
 (3,896 words)
 
-## Documentation & Resources
-
-- [Gaussian splats on visionOS](https://developer.apple.com/documentation/visionOS/gaussian-splats-on-visionos) _documentation_
-  - Markdown (sosumi.ai): https://sosumi.ai/documentation/visionOS/gaussian-splats-on-visionos
-  - DocC JSON: https://developer.apple.com/tutorials/data/documentation/visionOS/gaussian-splats-on-visionos.json
-
 ## Code Snippets
 
 ### Soft shadows — [4:02]

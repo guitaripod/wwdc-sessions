@@ -25,6 +25,9 @@ Discover the web for visionOS and learn how people can experience your web conte
 
 - [Reality Converter and USDZ Tools](https://developer.apple.com/augmented-reality/tools/) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/augmented-reality/tools/
+- [OpenUSD schemas for AR](https://developer.apple.com/documentation/usd/usd-schemas-for-ar) _documentation_
+  - Markdown (sosumi.ai): https://sosumi.ai/documentation/usd/usd-schemas-for-ar
+  - DocC JSON: https://developer.apple.com/tutorials/data/documentation/usd/usd-schemas-for-ar.json
 - [Safari Release Notes](https://developer.apple.com/documentation/safari-release-notes) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/safari-release-notes
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/safari-release-notes.json

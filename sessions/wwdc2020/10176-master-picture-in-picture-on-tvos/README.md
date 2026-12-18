@@ -27,13 +27,13 @@ Picture in Picture is coming to Apple TV: With simultaneous video playback and t
 
 - [Human Interface Guidelines: Playing video](https://developer.apple.com/design/human-interface-guidelines/playing-video) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/design/human-interface-guidelines/playing-video
-- [Adopting Picture in Picture Playback in tvOS](https://developer.apple.com/documentation/AVKit/adopting-picture-in-picture-playback-in-tvos) _samplecode_
+- [Adopting Picture in Picture playback in tvOS](https://developer.apple.com/documentation/AVKit/adopting-picture-in-picture-playback-in-tvos) _samplecode_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/AVKit/adopting-picture-in-picture-playback-in-tvos
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/AVKit/adopting-picture-in-picture-playback-in-tvos.json
-- [Adopting Picture in Picture in a Standard Player](https://developer.apple.com/documentation/AVKit/adopting-picture-in-picture-in-a-standard-player) _documentation_
+- [Adopting Picture in Picture in a standard player](https://developer.apple.com/documentation/AVKit/adopting-picture-in-picture-in-a-standard-player) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/AVKit/adopting-picture-in-picture-in-a-standard-player
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/AVKit/adopting-picture-in-picture-in-a-standard-player.json
-- [Adopting Picture in Picture in a Custom Player](https://developer.apple.com/documentation/AVKit/adopting-picture-in-picture-in-a-custom-player) _documentation_
+- [Adopting Picture in Picture in a custom player](https://developer.apple.com/documentation/AVKit/adopting-picture-in-picture-in-a-custom-player) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/AVKit/adopting-picture-in-picture-in-a-custom-player
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/AVKit/adopting-picture-in-picture-in-a-custom-player.json
 

@@ -26,7 +26,7 @@ Bring the latest advancements in Speech Synthesis to your apps. Learn how you ca
 - [Audio Unit](https://developer.apple.com/documentation/AudioUnit) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/AudioUnit
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/AudioUnit.json
-- [Creating an audio unit extension](https://developer.apple.com/documentation/AVFAudio/creating-an-audio-unit-extension) _documentation_
+- [Creating an Audio Unit extension](https://developer.apple.com/documentation/AVFAudio/creating-an-audio-unit-extension) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/AVFAudio/creating-an-audio-unit-extension
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/AVFAudio/creating-an-audio-unit-extension.json
 - [Speech Synthesis Markup Language (SSML)](https://www.w3.org/TR/speech-synthesis/) _guide_

@@ -29,7 +29,7 @@ Learn how to optimize your app for Apple silicon with two new hardware-assisted 
 - [Analyzing CPU usage with the Processor Trace instrument](https://developer.apple.com/documentation/Xcode/analyzing-cpu-usage-with-processor-trace) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/Xcode/analyzing-cpu-usage-with-processor-trace
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/Xcode/analyzing-cpu-usage-with-processor-trace.json
-- [Apple Silicon CPU Optimization Guide Version 4](https://developer.apple.com/documentation/Apple-Silicon/cpu-optimization-guide) _documentation_
+- [Apple Silicon CPU Optimization Guide](https://developer.apple.com/documentation/Apple-Silicon/cpu-optimization-guide) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/Apple-Silicon/cpu-optimization-guide
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/Apple-Silicon/cpu-optimization-guide.json
 - [Tuning your code’s performance for Apple silicon](https://developer.apple.com/documentation/Apple-Silicon/tuning-your-code-s-performance-for-apple-silicon) _documentation_

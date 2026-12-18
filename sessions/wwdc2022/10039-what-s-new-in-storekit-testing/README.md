@@ -30,7 +30,7 @@ Discover the latest tools to help you test your in-app purchases and subscriptio
 - [Reducing Involuntary Subscriber Churn](https://developer.apple.com/documentation/StoreKit/reducing-involuntary-subscriber-churn) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/StoreKit/reducing-involuntary-subscriber-churn
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/StoreKit/reducing-involuntary-subscriber-churn.json
-- [Testing In-App Purchases with sandbox](https://developer.apple.com/documentation/StoreKit/testing-in-app-purchases-with-sandbox) _documentation_
+- [Testing Apple In-App Purchases with sandbox](https://developer.apple.com/documentation/StoreKit/testing-in-app-purchases-with-sandbox) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/StoreKit/testing-in-app-purchases-with-sandbox
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/StoreKit/testing-in-app-purchases-with-sandbox.json
 - [Setting up StoreKit Testing in Xcode](https://developer.apple.com/documentation/Xcode/setting-up-storekit-testing-in-xcode) _documentation_

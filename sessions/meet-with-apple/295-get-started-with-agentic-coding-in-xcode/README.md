@@ -22,6 +22,8 @@ Take the first steps toward building your app with agentic coding tools in Xcode
 
 ## Documentation & Resources
 
+- [Get started with the Develop in Swift tutorials](https://developer.apple.com/tutorials/develop-in-swift/) _guide_
+  - Markdown (sosumi.ai): https://sosumi.ai/tutorials/develop-in-swift/
 - [Learn more about the Swift Student Challenge](https://developer.apple.com/swift-student-challenge/) _guide_
   - Markdown (sosumi.ai): https://sosumi.ai/swift-student-challenge/
 

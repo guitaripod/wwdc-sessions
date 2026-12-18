@@ -49,7 +49,7 @@ Learn how you can build simple entitlement logic to enhance the customer experie
 - [Implementing promotional offers in your app](https://developer.apple.com/documentation/StoreKit/implementing-promotional-offers-in-your-app) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/StoreKit/implementing-promotional-offers-in-your-app
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/StoreKit/implementing-promotional-offers-in-your-app.json
-- [In-App Purchase](https://developer.apple.com/documentation/StoreKit/in-app-purchase) _documentation_
+- [Apple In-App Purchase](https://developer.apple.com/documentation/StoreKit/in-app-purchase) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/StoreKit/in-app-purchase
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/StoreKit/in-app-purchase.json
 - [Enabling App Store Server Notifications](https://developer.apple.com/documentation/StoreKit/enabling-app-store-server-notifications) _documentation_

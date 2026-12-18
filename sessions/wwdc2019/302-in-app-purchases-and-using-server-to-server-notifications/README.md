@@ -31,7 +31,7 @@ Learn about the latest updates in StoreKit and dive deep into best practices for
 - [SKStorefront](https://developer.apple.com/documentation/StoreKit/SKStorefront) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/StoreKit/SKStorefront
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/StoreKit/SKStorefront.json
-- [Original API for In-App Purchase](https://developer.apple.com/documentation/StoreKit/original-api-for-in-app-purchase) _documentation_
+- [Original API for Apple In-App Purchase](https://developer.apple.com/documentation/StoreKit/original-api-for-in-app-purchase) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/StoreKit/original-api-for-in-app-purchase
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/StoreKit/original-api-for-in-app-purchase.json
 - [Auto-renewable subscriptions overview](https://developer.apple.com/app-store/subscriptions/) _documentation_

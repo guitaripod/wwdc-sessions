@@ -27,9 +27,6 @@ Learn how Digital Credentials can enhance online identity verification flows. We
 
 - [Set up Verify with Wallet on the Web in Apple Business Connect](https://support.apple.com/guide/business/prepare-set-verify-wallet-web-abcb17bcda04/web) _guide_
 - [Apple Business Connect](https://support.apple.com/guide/apple-business-connect/welcome/web) _guide_
-- [Implementing as an identity document provider](https://developer.apple.com/documentation/IdentityDocumentServices/Implenting-as-an-identity-document-provider) _documentation_
-  - Markdown (sosumi.ai): https://sosumi.ai/documentation/IdentityDocumentServices/Implenting-as-an-identity-document-provider
-  - DocC JSON: https://developer.apple.com/tutorials/data/documentation/IdentityDocumentServices/Implenting-as-an-identity-document-provider.json
 - [Requesting a mobile document on the web](https://developer.apple.com/documentation/IdentityDocumentServices/Requesting-a-mobile-document-on-the-web) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/IdentityDocumentServices/Requesting-a-mobile-document-on-the-web
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/IdentityDocumentServices/Requesting-a-mobile-document-on-the-web.json

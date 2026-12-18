@@ -29,9 +29,9 @@ Discover how SwiftUI leverages Swift concurrency to build safe and responsive ap
 - [Concurrency](https://developer.apple.com/documentation/Swift/concurrency) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/Swift/concurrency
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/Swift/concurrency.json
-- [Updating an App to Use Swift Concurrency](https://developer.apple.com/documentation/swift/updating_an_app_to_use_swift_concurrency) _samplecode_
-  - Markdown (sosumi.ai): https://sosumi.ai/documentation/swift/updating_an_app_to_use_swift_concurrency
-  - DocC JSON: https://developer.apple.com/tutorials/data/documentation/swift/updating_an_app_to_use_swift_concurrency.json
+- [Updating an app to use Swift concurrency](https://developer.apple.com/documentation/swift/updating-an-app-to-use-swift-concurrency) _samplecode_
+  - Markdown (sosumi.ai): https://sosumi.ai/documentation/swift/updating-an-app-to-use-swift-concurrency
+  - DocC JSON: https://developer.apple.com/tutorials/data/documentation/swift/updating-an-app-to-use-swift-concurrency.json
 - [The Swift Programming Language: Concurrency](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/concurrency/) _guide_
 
 ## Code Snippets

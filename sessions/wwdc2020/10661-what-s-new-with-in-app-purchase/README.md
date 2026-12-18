@@ -43,7 +43,7 @@ Create a great in-app purchase experience for your iPhone, iPad, Mac, and Apple 
 - [Setting up promotional offers](https://developer.apple.com/documentation/StoreKit/setting-up-promotional-offers) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/StoreKit/setting-up-promotional-offers
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/StoreKit/setting-up-promotional-offers.json
-- [In-App Purchase](https://developer.apple.com/documentation/StoreKit/in-app-purchase) _documentation_
+- [Apple In-App Purchase](https://developer.apple.com/documentation/StoreKit/in-app-purchase) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/StoreKit/in-app-purchase
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/StoreKit/in-app-purchase.json
 - [Enabling App Store Server Notifications](https://developer.apple.com/documentation/StoreKit/enabling-app-store-server-notifications) _documentation_

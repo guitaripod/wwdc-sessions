@@ -33,6 +33,9 @@ Discover the flexibility, versatility and power of Pixar’s Universal Scene Des
 - [USD Github Repository](https://github.com/PixarAnimationStudios/USD) _documentation_
 - [Search forums for USDZ](https://developer.apple.com/forums/tags/usdz) _developerForum_
   - Markdown (sosumi.ai): https://sosumi.ai/forums/tags/usdz
+- [OpenUSD schemas for AR](https://developer.apple.com/documentation/usd/usd-schemas-for-ar) _documentation_
+  - Markdown (sosumi.ai): https://sosumi.ai/documentation/usd/usd-schemas-for-ar
+  - DocC JSON: https://developer.apple.com/tutorials/data/documentation/usd/usd-schemas-for-ar.json
 
 ## Video
 

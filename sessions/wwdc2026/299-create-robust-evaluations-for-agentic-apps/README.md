@@ -34,7 +34,7 @@ Learn how to leverage advanced features of the Evaluations framework to build ro
 - [Evaluating tool-calling behavior](https://developer.apple.com/documentation/Evaluations/evaluating-tool-calling-behavior) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/Evaluations/evaluating-tool-calling-behavior
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/Evaluations/evaluating-tool-calling-behavior.json
-- [Scoring with model-as-judge evaluators](https://developer.apple.com/documentation/Evaluations/scoring-with-model-as-judge-evaluators) _documentation_
+- [Scoring with model-judge evaluators](https://developer.apple.com/documentation/Evaluations/scoring-with-model-as-judge-evaluators) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/Evaluations/scoring-with-model-as-judge-evaluators
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/Evaluations/scoring-with-model-as-judge-evaluators.json
 

@@ -33,6 +33,12 @@ Building on Background Assets, this session will introduce the new capability to
   - Markdown (sosumi.ai): https://sosumi.ai/help/app-store-connect/reference/maximum-build-file-sizes
 - [Overview of Apple-hosted asset packs](https://developer.apple.com/help/app-store-connect/manage-asset-packs/overview-of-apple-hosted-asset-packs) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/help/app-store-connect/manage-asset-packs/overview-of-apple-hosted-asset-packs
+- [Configuring an unmanaged Background Assets project](https://developer.apple.com/documentation/backgroundassets/configuring-an-unmanaged-background-assets-project) _documentation_
+  - Markdown (sosumi.ai): https://sosumi.ai/documentation/backgroundassets/configuring-an-unmanaged-background-assets-project
+  - DocC JSON: https://developer.apple.com/tutorials/data/documentation/backgroundassets/configuring-an-unmanaged-background-assets-project.json
+- [Downloading Apple-hosted asset packs](https://developer.apple.com/documentation/backgroundassets/downloading-apple-hosted-asset-packs) _documentation_
+  - Markdown (sosumi.ai): https://sosumi.ai/documentation/backgroundassets/downloading-apple-hosted-asset-packs
+  - DocC JSON: https://developer.apple.com/tutorials/data/documentation/backgroundassets/downloading-apple-hosted-asset-packs.json
 
 ## Code Snippets
 

@@ -45,7 +45,16 @@
     "duration": 2153
   },
   "codeSnippets": [],
-  "resources": [],
+  "resources": [
+    {
+      "title": "VoIP calling with CallKit",
+      "url": "https://developer.apple.com/documentation/CallKit/voip-calling-with-callkit",
+      "type": "samplecode",
+      "description": "Use the CallKit framework to integrate native VoIP calling.",
+      "sosumiURL": "https://sosumi.ai/documentation/CallKit/voip-calling-with-callkit",
+      "doccJSON": "https://developer.apple.com/tutorials/data/documentation/CallKit/voip-calling-with-callkit.json"
+    }
+  ],
   "path": "sessions/wwdc2016/230-enhancing-voip-apps-with-callkit/",
   "files": {
     "metadata": "sessions/wwdc2016/230-enhancing-voip-apps-with-callkit/metadata.json",

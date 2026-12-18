@@ -33,9 +33,8 @@ AirPlay 2 Video lets you share video from Apple devices to popular smart TVs. Le
   - Markdown (sosumi.ai): https://sosumi.ai/streaming/
 - [HTTP Live Streaming Tools](https://developer.apple.com/download/more/?=hls) _download_
   - Markdown (sosumi.ai): https://sosumi.ai/download/more/?=hls
-- [HTTP Live Streaming (HLS) authoring specification for Apple devices](https://developer.apple.com/documentation/HTTP-Live-Streaming/hls-authoring-specification-for-apple-devices) _documentation_
-  - Markdown (sosumi.ai): https://sosumi.ai/documentation/HTTP-Live-Streaming/hls-authoring-specification-for-apple-devices
-  - DocC JSON: https://developer.apple.com/tutorials/data/documentation/HTTP-Live-Streaming/hls-authoring-specification-for-apple-devices.json
+- [HTTP Live Streaming (HLS) authoring specification for Apple devices](https://developer.apple.com/streaming/hls-authoring-specification-for-apple-devices.html) _documentation_
+  - Markdown (sosumi.ai): https://sosumi.ai/streaming/hls-authoring-specification-for-apple-devices.html
 
 ## Video
 

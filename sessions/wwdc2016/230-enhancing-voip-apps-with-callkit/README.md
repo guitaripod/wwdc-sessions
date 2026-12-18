@@ -23,6 +23,12 @@ CallKit is a new framework that lets your VoIP app integrate tightly with the na
 [Read the transcript](transcript.md) · [Structured JSON](transcript.json)
 (5,457 words)
 
+## Documentation & Resources
+
+- [VoIP calling with CallKit](https://developer.apple.com/documentation/CallKit/voip-calling-with-callkit) _samplecode_
+  - Markdown (sosumi.ai): https://sosumi.ai/documentation/CallKit/voip-calling-with-callkit
+  - DocC JSON: https://developer.apple.com/tutorials/data/documentation/CallKit/voip-calling-with-callkit.json
+
 ## Video
 
 - HLS stream: https://devstreaming-cdn.apple.com/videos/wwdc/2016/230b83wfxc7m69dm90q/230/hls_vod_mvp.m3u8

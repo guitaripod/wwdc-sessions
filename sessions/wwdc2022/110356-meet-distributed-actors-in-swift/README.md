@@ -23,9 +23,6 @@ Discover distributed actors — an extension of Swift’s actor model that simpl
 
 ## Documentation & Resources
 
-- [TicTacFish: Implementing a game using distributed actors](https://developer.apple.com/documentation/swift/tictacfish_implementing_a_game_using_distributed_actors) _samplecode_
-  - Markdown (sosumi.ai): https://sosumi.ai/documentation/swift/tictacfish_implementing_a_game_using_distributed_actors
-  - DocC JSON: https://developer.apple.com/tutorials/data/documentation/swift/tictacfish_implementing_a_game_using_distributed_actors.json
 - [Swift Forums: Distributed Actors](https://forums.swift.org/c/server/distributed-actors/79) _documentation_
 - [SE-0344: Distributed Actor Runtime](https://github.com/apple/swift-evolution/blob/main/proposals/0344-distributed-actor-runtime.md) _guide_
 - [SE-0336: Distributed Actor Isolation](https://github.com/apple/swift-evolution/blob/main/proposals/0336-distributed-actor-isolation.md) _guide_

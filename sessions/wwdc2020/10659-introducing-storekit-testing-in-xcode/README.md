@@ -25,13 +25,13 @@ Discover StoreKit Testing in Xcode — a local environment for testing your in-a
 
 ## Documentation & Resources
 
-- [Testing In-App Purchases with sandbox](https://developer.apple.com/documentation/StoreKit/testing-in-app-purchases-with-sandbox) _documentation_
+- [Testing Apple In-App Purchases with sandbox](https://developer.apple.com/documentation/StoreKit/testing-in-app-purchases-with-sandbox) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/StoreKit/testing-in-app-purchases-with-sandbox
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/StoreKit/testing-in-app-purchases-with-sandbox.json
 - [StoreKit Test](https://developer.apple.com/documentation/StoreKitTest) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/StoreKitTest
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/StoreKitTest.json
-- [Testing In-App Purchases in Xcode](https://developer.apple.com/documentation/StoreKit/testing-in-app-purchases-in-xcode) _documentation_
+- [Testing Apple In-App Purchases in Xcode](https://developer.apple.com/documentation/StoreKit/testing-in-app-purchases-in-xcode) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/StoreKit/testing-in-app-purchases-in-xcode
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/StoreKit/testing-in-app-purchases-in-xcode.json
 - [Setting up StoreKit Testing in Xcode](https://developer.apple.com/documentation/Xcode/setting-up-storekit-testing-in-xcode) _documentation_

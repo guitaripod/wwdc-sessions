@@ -25,7 +25,7 @@ Learn how you can test in-app purchases throughout development with StoreKit Tes
 
 - [Turn on Family Sharing for in-app purchases](https://developer.apple.com/help/app-store-connect/configure-in-app-purchase-settings/turn-on-family-sharing-for-in-app-purchases) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/help/app-store-connect/configure-in-app-purchase-settings/turn-on-family-sharing-for-in-app-purchases
-- [Testing failing subscription renewals and In-App Purchases](https://developer.apple.com/documentation/StoreKit/testing-failing-subscription-renewals-and-in-app-purchases) _documentation_
+- [Testing failing subscription renewals and Apple In-App Purchases](https://developer.apple.com/documentation/StoreKit/testing-failing-subscription-renewals-and-in-app-purchases) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/StoreKit/testing-failing-subscription-renewals-and-in-app-purchases
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/StoreKit/testing-failing-subscription-renewals-and-in-app-purchases.json
 - [Message](https://developer.apple.com/documentation/StoreKit/Message) _documentation_
@@ -34,7 +34,7 @@ Learn how you can test in-app purchases throughout development with StoreKit Tes
 - [App Store Server Notifications](https://developer.apple.com/documentation/appstoreservernotifications) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/appstoreservernotifications
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/appstoreservernotifications.json
-- [Testing In-App Purchases with sandbox](https://developer.apple.com/documentation/StoreKit/testing-in-app-purchases-with-sandbox) _documentation_
+- [Testing Apple In-App Purchases with sandbox](https://developer.apple.com/documentation/StoreKit/testing-in-app-purchases-with-sandbox) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/StoreKit/testing-in-app-purchases-with-sandbox
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/StoreKit/testing-in-app-purchases-with-sandbox.json
 - [Setting up StoreKit Testing in Xcode](https://developer.apple.com/documentation/Xcode/setting-up-storekit-testing-in-xcode) _documentation_

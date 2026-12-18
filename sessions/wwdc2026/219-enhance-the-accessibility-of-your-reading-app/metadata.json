@@ -94,7 +94,7 @@
       "title": "accessibilityLinkedGroup(id:in:)",
       "url": "https://developer.apple.com/documentation/SwiftUI/View/accessibilityLinkedGroup(id:in:)",
       "type": "documentation",
-      "description": "Links multiple accessibility elements so that the user can quickly",
+      "description": "Links multiple accessibility elements so that the user can quickly navigate from one element to another, even when the elements are not near each other in the accessibility hierarchy.",
       "sosumiURL": "https://sosumi.ai/documentation/SwiftUI/View/accessibilityLinkedGroup(id:in:)",
       "doccJSON": "https://developer.apple.com/tutorials/data/documentation/SwiftUI/View/accessibilityLinkedGroup(id:in:).json"
     },
@@ -102,7 +102,7 @@
       "title": "causesPageTurn",
       "url": "https://developer.apple.com/documentation/SwiftUI/AccessibilityTraits/causesPageTurn",
       "type": "documentation",
-      "description": "The accessibility element causes an automatic page turn when VoiceOver",
+      "description": "The accessibility element causes an automatic page turn when VoiceOver finishes reading the text within it.",
       "sosumiURL": "https://sosumi.ai/documentation/SwiftUI/AccessibilityTraits/causesPageTurn",
       "doccJSON": "https://developer.apple.com/tutorials/data/documentation/SwiftUI/AccessibilityTraits/causesPageTurn.json"
     },

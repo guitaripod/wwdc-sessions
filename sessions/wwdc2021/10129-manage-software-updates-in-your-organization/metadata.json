@@ -45,6 +45,14 @@
   "codeSnippets": [],
   "resources": [
     {
+      "title": "Schedule OS Update",
+      "url": "https://developer.apple.com/documentation/DeviceManagement/Schedule-OS-Update-Command",
+      "type": "documentation",
+      "description": "Schedule an update of the operating system on a device. Removed: use the declarative management com.apple.configuration.softwareupdate.enforcement.specific configuration.",
+      "sosumiURL": "https://sosumi.ai/documentation/DeviceManagement/Schedule-OS-Update-Command",
+      "doccJSON": "https://developer.apple.com/tutorials/data/documentation/DeviceManagement/Schedule-OS-Update-Command.json"
+    },
+    {
       "title": "AppleSeed",
       "url": "https://appleseed.apple.com/",
       "type": "documentation",

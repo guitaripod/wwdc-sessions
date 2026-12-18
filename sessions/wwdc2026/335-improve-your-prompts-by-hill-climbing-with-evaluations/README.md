@@ -28,7 +28,7 @@ Learn comparative evaluation techniques to guide your prompt engineering and sel
 - [Book Tracker: Using Evaluations to evaluate an intelligent feature](https://developer.apple.com/documentation/Evaluations/book-tracker-using-evaluations-to-evaluate-an-intelligent-feature) _samplecode_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/Evaluations/book-tracker-using-evaluations-to-evaluate-an-intelligent-feature
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/Evaluations/book-tracker-using-evaluations-to-evaluate-an-intelligent-feature.json
-- [Designing effective model-as-judge evaluators](https://developer.apple.com/documentation/Evaluations/designing-effective-model-judges) _documentation_
+- [Designing effective model-judge evaluators](https://developer.apple.com/documentation/Evaluations/designing-effective-model-judges) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/Evaluations/designing-effective-model-judges
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/Evaluations/designing-effective-model-judges.json
 - [Designing specific, measurable criteria in an evaluation suite](https://developer.apple.com/documentation/Evaluations/designing-evaluation-criteria) _documentation_

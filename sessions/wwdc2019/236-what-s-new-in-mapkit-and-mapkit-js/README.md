@@ -29,9 +29,6 @@ MapKit and MapKit JS bring fully featured Apple Maps to your app and website. Se
 - [Displaying Indoor Maps with MapKit JS](https://developer.apple.com/documentation/MapKitJS/displaying-indoor-maps-with-mapkit-js) _samplecode_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/MapKitJS/displaying-indoor-maps-with-mapkit-js
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/MapKitJS/displaying-indoor-maps-with-mapkit-js.json
-- [Optimizing Map Views with Filtering and Camera Constraints](https://developer.apple.com/documentation/mapkit/mkmapview/optimizing_map_views_with_filtering_and_camera_constraints) _samplecode_
-  - Markdown (sosumi.ai): https://sosumi.ai/documentation/mapkit/mkmapview/optimizing_map_views_with_filtering_and_camera_constraints
-  - DocC JSON: https://developer.apple.com/tutorials/data/documentation/mapkit/mkmapview/optimizing_map_views_with_filtering_and_camera_constraints.json
 - [Apple Developer: MapKit JS](https://developer.apple.com/maps/mapkitjs/) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/maps/mapkitjs/
 - [MapKit](https://developer.apple.com/documentation/MapKit) _documentation_

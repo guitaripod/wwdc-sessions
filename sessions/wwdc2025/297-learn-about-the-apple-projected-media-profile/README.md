@@ -41,9 +41,8 @@ Dive into the Apple Projected Media Profile (APMP) and see how APMP enables 180Â
 - [HTTP Live Streaming](https://developer.apple.com/documentation/HTTP-Live-Streaming) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/HTTP-Live-Streaming
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/HTTP-Live-Streaming.json
-- [HTTP Live Streaming (HLS) authoring specification for Apple devices](https://developer.apple.com/documentation/HTTP-Live-Streaming/hls-authoring-specification-for-apple-devices) _documentation_
-  - Markdown (sosumi.ai): https://sosumi.ai/documentation/HTTP-Live-Streaming/hls-authoring-specification-for-apple-devices
-  - DocC JSON: https://developer.apple.com/tutorials/data/documentation/HTTP-Live-Streaming/hls-authoring-specification-for-apple-devices.json
+- [HTTP Live Streaming (HLS) authoring specification for Apple devices](https://developer.apple.com/streaming/hls-authoring-specification-for-apple-devices.html) _documentation_
+  - Markdown (sosumi.ai): https://sosumi.ai/streaming/hls-authoring-specification-for-apple-devices.html
 - [AVFoundation](https://developer.apple.com/documentation/AVFoundation) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/AVFoundation
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/AVFoundation.json

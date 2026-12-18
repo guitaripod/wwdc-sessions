@@ -35,9 +35,6 @@ The recipe for a great app begins with a clear and robust navigation structure. 
 - [NavigationStack](https://developer.apple.com/documentation/SwiftUI/NavigationStack) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/SwiftUI/NavigationStack
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/SwiftUI/NavigationStack.json
-- [Bringing robust navigation structure to your SwiftUI app](https://developer.apple.com/documentation/swiftui/bringing_robust_navigation_structure_to_your_swiftui_app) _samplecode_
-  - Markdown (sosumi.ai): https://sosumi.ai/documentation/swiftui/bringing_robust_navigation_structure_to_your_swiftui_app
-  - DocC JSON: https://developer.apple.com/tutorials/data/documentation/swiftui/bringing_robust_navigation_structure_to_your_swiftui_app.json
 
 ## Code Snippets
 

@@ -25,9 +25,9 @@ Core NFC is an exciting new framework that enables you to read NFC tags in your 
 
 ## Documentation & Resources
 
-- [Core NFC Tag Reading](https://developer.apple.com/documentation/corenfc/building_an_nfc_tag_reader_app) _samplecode_
-  - Markdown (sosumi.ai): https://sosumi.ai/documentation/corenfc/building_an_nfc_tag_reader_app
-  - DocC JSON: https://developer.apple.com/tutorials/data/documentation/corenfc/building_an_nfc_tag_reader_app.json
+- [Building an NFC Tag-Reader App](https://developer.apple.com/documentation/corenfc/building-an-nfc-tag-reader-app) _samplecode_
+  - Markdown (sosumi.ai): https://sosumi.ai/documentation/corenfc/building-an-nfc-tag-reader-app
+  - DocC JSON: https://developer.apple.com/tutorials/data/documentation/corenfc/building-an-nfc-tag-reader-app.json
 - [Core NFC](https://developer.apple.com/documentation/CoreNFC) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/CoreNFC
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/CoreNFC.json

@@ -81,7 +81,7 @@
       "title": "List",
       "url": "https://developer.apple.com/documentation/SwiftUI/List",
       "type": "documentation",
-      "description": "A container that presents rows of data arranged in a single column,",
+      "description": "A container that presents rows of data arranged in a single column, optionally providing the ability to select one or more members.",
       "sosumiURL": "https://sosumi.ai/documentation/SwiftUI/List",
       "doccJSON": "https://developer.apple.com/tutorials/data/documentation/SwiftUI/List.json"
     },
@@ -89,7 +89,7 @@
       "title": "Migrating to new navigation types",
       "url": "https://developer.apple.com/documentation/SwiftUI/Migrating-to-New-Navigation-Types",
       "type": "guide",
-      "description": "Improve navigation behavior in your app by replacing navigation views",
+      "description": "Improve navigation behavior in your app by replacing navigation views with navigation stacks and navigation split views.",
       "sosumiURL": "https://sosumi.ai/documentation/SwiftUI/Migrating-to-New-Navigation-Types",
       "doccJSON": "https://developer.apple.com/tutorials/data/documentation/SwiftUI/Migrating-to-New-Navigation-Types.json"
     },
@@ -97,7 +97,7 @@
       "title": "NavigationSplitView",
       "url": "https://developer.apple.com/documentation/SwiftUI/NavigationSplitView",
       "type": "documentation",
-      "description": "A view that presents views in two or three columns, where selections in",
+      "description": "A view that presents views in two or three columns, where selections in leading columns control presentations in subsequent columns.",
       "sosumiURL": "https://sosumi.ai/documentation/SwiftUI/NavigationSplitView",
       "doccJSON": "https://developer.apple.com/tutorials/data/documentation/SwiftUI/NavigationSplitView.json"
     },
@@ -105,17 +105,9 @@
       "title": "NavigationStack",
       "url": "https://developer.apple.com/documentation/SwiftUI/NavigationStack",
       "type": "documentation",
-      "description": "A view that displays a root view and enables you to present additional",
+      "description": "A view that displays a root view and enables you to present additional views over the root view.",
       "sosumiURL": "https://sosumi.ai/documentation/SwiftUI/NavigationStack",
       "doccJSON": "https://developer.apple.com/tutorials/data/documentation/SwiftUI/NavigationStack.json"
-    },
-    {
-      "title": "Bringing robust navigation structure to your SwiftUI app",
-      "url": "https://developer.apple.com/documentation/swiftui/bringing_robust_navigation_structure_to_your_swiftui_app",
-      "type": "samplecode",
-      "description": "Use navigation links, stacks, destinations, and paths to provide a streamlined experience for all platforms, as well as behaviors such as deep linking and state restoration.",
-      "sosumiURL": "https://sosumi.ai/documentation/swiftui/bringing_robust_navigation_structure_to_your_swiftui_app",
-      "doccJSON": "https://developer.apple.com/tutorials/data/documentation/swiftui/bringing_robust_navigation_structure_to_your_swiftui_app.json"
     }
   ],
   "path": "sessions/wwdc2022/10054-the-swiftui-cookbook-for-navigation/",

@@ -2,8 +2,8 @@
   "$schema": "https://raw.githubusercontent.com/guitaripod/wwdc-sessions/master/schema/catalog.schema.json",
   "schemaVersion": 1,
   "builderVersion": 2,
-  "generatedAt": "2026-12-17T00:47:41+00:00",
-  "sourceUpdated": "2026-12-16T12:13:43-08:00",
+  "generatedAt": "2026-12-18T22:40:37+00:00",
+  "sourceUpdated": "2026-12-18T12:12:35-08:00",
   "source": "Apple WWDC developer-video feeds (resolved via api2024.wwdc.io)",
   "rawBase": "https://raw.githubusercontent.com/guitaripod/wwdc-sessions/master",
   "license": "Content © Apple Inc. Tooling under MIT (see LICENSE/NOTICE).",
@@ -1217,7 +1217,7 @@
         "spa",
         "zho"
       ],
-      "resourceCount": 1,
+      "resourceCount": 2,
       "codeSnippetCount": 0,
       "path": "sessions/meet-with-apple/295-get-started-with-agentic-coding-in-xcode/",
       "description": "Take the first steps toward building your app with agentic coding tools in Xcode. In this online event, you can ask questions and learn from Apple engineers and designers how to plan, build, and test your app with coding agents."
@@ -4442,7 +4442,7 @@
         "spa",
         "zho"
       ],
-      "resourceCount": 1,
+      "resourceCount": 0,
       "codeSnippetCount": 11,
       "path": "sessions/wwdc2026/279-explore-advances-in-realitykit/",
       "description": "Discover the latest advancements in RealityKit designed to make your apps and games more immersive and realistic than ever. Explore powerful new capabilities including interactive cloth simulations, NavMesh pathfinding, mixed reality lighting, and customizable reverb meshes for enhanced spatial audio. Elevate your visual fidelity with improved shadows, character rendering enhancements, and support for Gaussian splatting."
@@ -5177,7 +5177,7 @@
         "spa",
         "zho"
       ],
-      "resourceCount": 3,
+      "resourceCount": 2,
       "codeSnippetCount": 8,
       "path": "sessions/wwdc2026/303-build-a-responsive-camera-app-that-launches-quickly/",
       "description": "Discover how to build a camera app that launches instantly so people never miss the perfect shot. Explore how to optimize the entire camera launch sequence — from app startup to first preview frame. Ensure your app has a polished camera experience by learning about new API’s that deliver faster launches, and best practices for smooth preview rendering and maintaining sustainable performance."
@@ -10559,7 +10559,7 @@
         "spa",
         "zho"
       ],
-      "resourceCount": 4,
+      "resourceCount": 3,
       "codeSnippetCount": 0,
       "path": "sessions/wwdc2025/232-verify-identity-documents-on-the-web/",
       "description": "Learn how Digital Credentials can enhance online identity verification flows. We’ll cover how websites can integrate the Digital Credentials API to enable requesting information from IDs in Wallet. We’ll also explore how apps can provide their own identity documents for online verification using the new IdentityDocumentServices framework."
@@ -13796,7 +13796,7 @@
         "spa",
         "zho"
       ],
-      "resourceCount": 4,
+      "resourceCount": 6,
       "codeSnippetCount": 9,
       "path": "sessions/wwdc2025/325-discover-apple-hosted-background-assets/",
       "description": "Building on Background Assets, this session will introduce the new capability to download asset packs of content for games and other applications. Learn how Apple can host these asset packs for you or how to manage self-hosting options. We’ll delve into the native API integration and the corresponding App Store implementations, providing you with the tools to enhance your app’s content delivery and user experience."
@@ -15708,7 +15708,7 @@
         "spa",
         "zho"
       ],
-      "resourceCount": 2,
+      "resourceCount": 1,
       "codeSnippetCount": 7,
       "path": "sessions/wwdc2024/10100-create-enhanced-spatial-computing-experiences-with-arkit/",
       "description": "Learn how to create captivating immersive experiences with ARKit’s latest features. Explore ways to use room tracking and object tracking to further engage with your surroundings. We’ll also share how your app can react to changes in your environment’s lighting on this platform. Discover improvements in hand tracking and plane detection which can make your spatial experiences more intuitive."
@@ -16921,7 +16921,7 @@
         "spa",
         "zho"
       ],
-      "resourceCount": 4,
+      "resourceCount": 3,
       "codeSnippetCount": 15,
       "path": "sessions/wwdc2024/10135-what-s-new-in-xcode-16/",
       "description": "Discover the latest productivity and performance improvements in Xcode 16. Learn about enhancements to code completion, diagnostics, and Xcode Previews. Find out more about updates in builds and explore improvements in debugging and Instruments."
@@ -21702,7 +21702,7 @@
         "spa",
         "zho"
       ],
-      "resourceCount": 4,
+      "resourceCount": 5,
       "codeSnippetCount": 5,
       "path": "sessions/wwdc2023/10052-discover-calendar-and-eventkit/",
       "description": "Discover how you can bring Calendar into your app and help people better manage their time. Find out how to create new events from your app, fetch events, and implement a virtual conference extension. We’ll also take you through some of the changes to calendar access levels that help your app stay connected without compromising the privacy of someone’s calendar data."
@@ -27205,7 +27205,7 @@
         "spa",
         "zho"
       ],
-      "resourceCount": 3,
+      "resourceCount": 4,
       "codeSnippetCount": 0,
       "path": "sessions/wwdc2023/10279-meet-safari-for-spatial-computing/",
       "description": "Discover the web for visionOS and learn how people can experience your web content in a whole new way. Explore the unique input model powering this platform and learn how you can optimize your website for spatial computing. We’ll also share how emerging standards are helping shape 3D experiences for the web."
@@ -29175,7 +29175,7 @@
         "spa",
         "zho"
       ],
-      "resourceCount": 6,
+      "resourceCount": 5,
       "codeSnippetCount": 0,
       "path": "sessions/wwdc2022/10035-what-s-new-in-mapkit/",
       "description": "Come along with us as MapKit enters a new dimension. We'll show you how you can upgrade your app to use the latest map and support the highly-detailed 3D City Experience. Learn how you can visualize data using overlays while ensuring they integrate smoothly into the 3D map. We’ll also cover how to create interactive and immersive experiences with Selectable Map Features and Look Around APIs."
@@ -29872,7 +29872,7 @@
         "spa",
         "zho"
       ],
-      "resourceCount": 5,
+      "resourceCount": 4,
       "codeSnippetCount": 5,
       "path": "sessions/wwdc2022/10054-the-swiftui-cookbook-for-navigation/",
       "description": "The recipe for a great app begins with a clear and robust navigation structure. Join the SwiftUI team in our proverbial coding kitchen and learn how you can cook up a great experience for your app. We’ll introduce you to SwiftUI’s navigation stack and split view features, show you how you can link to specific areas of your app, and explore how you can quickly and easily restore navigational state."
@@ -32315,7 +32315,7 @@
         "spa",
         "zho"
       ],
-      "resourceCount": 3,
+      "resourceCount": 4,
       "codeSnippetCount": 0,
       "path": "sessions/wwdc2022/10129-understand-usd-fundamentals/",
       "description": "Discover the fundamentals of Pixar's Universal Scene Description (USD) and learn how it can help you build great 3D assets and workflows. We'll introduce you to the core concepts behind USD and explore how you can integrate the format into your content creation pipeline. We'll also show you how to harness the power of USD by using composition to create flexible and versatile assets."
@@ -32727,7 +32727,7 @@
         "spa",
         "zho"
       ],
-      "resourceCount": 3,
+      "resourceCount": 4,
       "codeSnippetCount": 7,
       "path": "sessions/wwdc2022/10141-explore-usd-tools-and-rendering/",
       "description": "Discover the latest advancements in tooling to help you generate, inspect, and convert Universal Scene Description (USD) assets. We'll learn about updates to these tools and help you integrate them into your content creation pipeline. We'll also explore the power of USD Hydra rendering, and show how you can integrate it into your own apps. For an introduction to USD, watch \"Understand USD fundamentals\" from WWDC22."
@@ -34569,7 +34569,7 @@
         "spa",
         "zho"
       ],
-      "resourceCount": 5,
+      "resourceCount": 4,
       "codeSnippetCount": 7,
       "path": "sessions/wwdc2022/110356-meet-distributed-actors-in-swift/",
       "description": "Discover distributed actors — an extension of Swift’s actor model that simplifies development of distributed systems. We'll explore how distributed actor isolation and location transparency can help you avoid the accidental complexity of networking, serialization, and other transport concerns when working with distributed apps and systems. To get the most out of this session, watch “Protect mutable state with Swift actors” from WWDC21."
@@ -39869,7 +39869,7 @@
         "spa",
         "zho"
       ],
-      "resourceCount": 6,
+      "resourceCount": 7,
       "codeSnippetCount": 0,
       "path": "sessions/wwdc2021/10077-create-3d-workflows-with-usd/",
       "description": "Discover the flexibility, versatility and power of Pixar’s Universal Scene Description (USD) for your 3D workflows. Learn how you can use the USD file format in your professional workflows for macOS: Scan 3D models of your real-world objects using Object Capture, utilize the potential of third-party digital content creation tools, and build high-quality rendered sequences."
@@ -41555,7 +41555,7 @@
         "spa",
         "zho"
       ],
-      "resourceCount": 2,
+      "resourceCount": 3,
       "codeSnippetCount": 0,
       "path": "sessions/wwdc2021/10129-manage-software-updates-in-your-organization/",
       "description": "In a managed device environment, you often need to control the pace of software updates while you test the latest operating systems within your company or education institution. Discover the tools you have at your disposal to defer, deploy, and enforce software updates."
@@ -60231,7 +60231,7 @@
         "spa",
         "zho"
       ],
-      "resourceCount": 5,
+      "resourceCount": 4,
       "codeSnippetCount": 0,
       "path": "sessions/wwdc2019/236-what-s-new-in-mapkit-and-mapkit-js/",
       "description": "MapKit and MapKit JS bring fully featured Apple Maps to your app and website. See how the latest features give you more control over the base map presentation, finer-grained search and result filtering of points of interest and address information, and integration with standard data formats for custom overlays and annotations."
@@ -70254,7 +70254,7 @@
         "spa",
         "zho"
       ],
-      "resourceCount": 0,
+      "resourceCount": 1,
       "codeSnippetCount": 0,
       "path": "sessions/wwdc2016/230-enhancing-voip-apps-with-callkit/",
       "description": "CallKit is a new framework that lets your VoIP app integrate tightly with the native Phone UI. Learn how you can have your incoming calls displayed fully on the lock screen. Get details on how people can choose to use your app when making calls from the native Phone app’s contacts, favorites, and recents. See how adopting CallKit lets your app coexist seamlessly with other active calls, and allow your calls to interact with CarPlay and Bluetooth accessories."

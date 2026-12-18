@@ -26,10 +26,10 @@ hasTranscript: false
 - [UISearchController](https://developer.apple.com/documentation/UIKit/UISearchController) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/UIKit/UISearchController
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/UIKit/UISearchController.json
-- [Adopting Picture in Picture in a Standard Player](https://developer.apple.com/documentation/AVKit/adopting-picture-in-picture-in-a-standard-player) _documentation_
+- [Adopting Picture in Picture in a standard player](https://developer.apple.com/documentation/AVKit/adopting-picture-in-picture-in-a-standard-player) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/AVKit/adopting-picture-in-picture-in-a-standard-player
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/AVKit/adopting-picture-in-picture-in-a-standard-player.json
-- [Adopting Picture in Picture in a Custom Player](https://developer.apple.com/documentation/AVKit/adopting-picture-in-picture-in-a-custom-player) _documentation_
+- [Adopting Picture in Picture in a custom player](https://developer.apple.com/documentation/AVKit/adopting-picture-in-picture-in-a-custom-player) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/AVKit/adopting-picture-in-picture-in-a-custom-player
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/AVKit/adopting-picture-in-picture-in-a-custom-player.json
 - [Human Interface Guidelines: Designing for tvOS](https://developer.apple.com/design/human-interface-guidelines/designing-for-tvos) _documentation_

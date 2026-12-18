@@ -23,13 +23,13 @@ Get to know the latest enhancements to StoreKit 2 and StoreKit Testing in Xcode.
 
 ## Documentation & Resources
 
-- [Testing failing subscription renewals and In-App Purchases](https://developer.apple.com/documentation/StoreKit/testing-failing-subscription-renewals-and-in-app-purchases) _documentation_
+- [Testing failing subscription renewals and Apple In-App Purchases](https://developer.apple.com/documentation/StoreKit/testing-failing-subscription-renewals-and-in-app-purchases) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/StoreKit/testing-failing-subscription-renewals-and-in-app-purchases
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/StoreKit/testing-failing-subscription-renewals-and-in-app-purchases.json
 - [Message](https://developer.apple.com/documentation/StoreKit/Message) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/StoreKit/Message
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/StoreKit/Message.json
-- [Supporting promoted In-App Purchases in your app](https://developer.apple.com/documentation/StoreKit/supporting-promoted-in-app-purchases-in-your-app) _documentation_
+- [Supporting promoted Apple In-App Purchases in your app](https://developer.apple.com/documentation/StoreKit/supporting-promoted-in-app-purchases-in-your-app) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/StoreKit/supporting-promoted-in-app-purchases-in-your-app
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/StoreKit/supporting-promoted-in-app-purchases-in-your-app.json
 - [Turn on Family Sharing for in-app purchases in App Store Connect](https://help.apple.com/app-store-connect/#/dev45b03fab9) _documentation_

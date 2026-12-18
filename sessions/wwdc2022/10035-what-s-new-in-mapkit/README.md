@@ -24,9 +24,6 @@ Come along with us as MapKit enters a new dimension. We'll show you how you can 
 ## Documentation & Resources
 
 - [iOS and iPadOS Feature Availability](https://www.apple.com/ios/feature-availability/) _documentation_
-- [Explore a location with a highly detailed map and Look Around](https://developer.apple.com/documentation/mapkit/mapkit_for_appkit_and_uikit/explore_a_location_with_a_highly_detailed_map_and_look_around) _samplecode_
-  - Markdown (sosumi.ai): https://sosumi.ai/documentation/mapkit/mapkit_for_appkit_and_uikit/explore_a_location_with_a_highly_detailed_map_and_look_around
-  - DocC JSON: https://developer.apple.com/tutorials/data/documentation/mapkit/mapkit_for_appkit_and_uikit/explore_a_location_with_a_highly_detailed_map_and_look_around.json
 - [Interacting with nearby points of interest](https://developer.apple.com/documentation/MapKit/interacting-with-nearby-points-of-interest) _samplecode_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/MapKit/interacting-with-nearby-points-of-interest
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/MapKit/interacting-with-nearby-points-of-interest.json

@@ -30,6 +30,9 @@ Discover the latest advancements in tooling to help you generate, inspect, and c
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/Metal/creating-a-3d-application-with-hydra-rendering.json
 - [Introduction to Universal Scene Description (USD)](https://graphics.pixar.com/usd/docs/index.html) _documentation_
 - [ASWF USD Working Group](https://wiki.aswf.io/display/WGUSD/USD+Working+Group) _documentation_
+- [OpenUSD schemas for AR](https://developer.apple.com/documentation/usd/usd-schemas-for-ar) _documentation_
+  - Markdown (sosumi.ai): https://sosumi.ai/documentation/usd/usd-schemas-for-ar
+  - DocC JSON: https://developer.apple.com/tutorials/data/documentation/usd/usd-schemas-for-ar.json
 
 ## Code Snippets
 

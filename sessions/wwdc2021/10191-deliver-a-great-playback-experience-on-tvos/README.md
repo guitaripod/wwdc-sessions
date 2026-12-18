@@ -25,7 +25,7 @@ Find out how you can use Apple TV’s redesigned playback interface to build gre
 
 ## Documentation & Resources
 
-- [Customizing the tvOS Playback Experience](https://developer.apple.com/documentation/AVKit/customizing-the-tvos-playback-experience) _documentation_
+- [Customizing the tvOS playback experience](https://developer.apple.com/documentation/AVKit/customizing-the-tvos-playback-experience) _documentation_
   - Markdown (sosumi.ai): https://sosumi.ai/documentation/AVKit/customizing-the-tvos-playback-experience
   - DocC JSON: https://developer.apple.com/tutorials/data/documentation/AVKit/customizing-the-tvos-playback-experience.json
 - [AVKit](https://developer.apple.com/documentation/AVKit) _documentation_
