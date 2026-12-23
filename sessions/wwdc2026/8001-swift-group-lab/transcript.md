@@ -4,7 +4,7 @@ event: "wwdc2026"
 title: "Swift Group Lab"
 url: "https://developer.apple.com/videos/play/wwdc2026/8001"
 language: "eng"
-words: 11136
+words: 11134
 ---
 
 # Swift Group Lab — Transcript
@@ -23,7 +23,7 @@ words: 11136
 
 **[3:53]** So Embedded Swift is about running Swift in tiny places, bare metal firmware, small devices. And we've really made the language just much easier to use. So the Swift code you write everywhere else you can now use in Embedded Swift. And so it's really fun to see what cool things people can build with it. Now that you can target anything really easily. Yeah, I highly recommend also checking out the sample projects and things like that in the GitHub repo, because it's so much fun to just explore how Embedded Swift can be used. All right, we've got some great questions from developers. First up, we have one from Syracusa. What's the best way to transfer ownership of data from one isolation domain to another? For example, an actor that generates a large amount of non-Sendable data and then wants to pass this data
 
-**[4:38]** off to another actor without making a copy or relinquishing relinquishing its own ability to access the data. This is Holly. Do you have any ideas on how you could approach this? Yeah. So the Swift concurrency model has this concept called region-based isolation, where you are allowed to transfer non-Sendable data from one actor to another as long as the original actor can no longer access that non-Sendable data after that point of transfer. So there are some cases where the compiler can just know that this is safe because of your use of those values. If you want to deliberately annotate in parameters or return types, there is a keyword called sending that indicates that it's,
+**[4:38]** off to another actor without making a copy or relinquishing relinquishing its own ability to access the data. Holly, do you have any ideas on how you could approach this? Yeah. So the Swift concurrency model has this concept called region-based isolation, where you are allowed to transfer non-Sendable data from one actor to another as long as the original actor can no longer access that non-Sendable data after that point of transfer. So there are some cases where the compiler can just know that this is safe because of your use of those values. If you want to deliberately annotate in parameters or return types, there is a keyword called sending that indicates that it's,
 
 **[5:24]** it's some non-Sendable value that you're going to transfer off or return from an actor to be used somewhere else safely. And then if you need to store those values, that's something that you can only accomplish with some of the unsafe opt outs today. But there's an active pitch on the forums. I think right now it's called disconnected, but it is a data type that's meant to preserve that property through like actually storing those values if you need to store it, and then later on transfer that somewhere else. So that's an active area of language evolution. I was going to say, if you have any feedback for that, definitely join the conversation in forums because it's still being designed and discussed. All right, following up on another, there's another concurrency question. So Holly, this might be for you again from Ashraf.
 
